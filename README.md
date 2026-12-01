@@ -5,6 +5,8 @@
 
 <h1 align="center">Sidekin</h1>
 
+<p align="center"><a href="https://limingrui679-design.github.io/Sidekin/">Explore the companion rules</a></p>
+
 <div align="center">
   <img src="docs/readme/app-icon-readme.png" alt="Sidekin app icon" width="96">
   <br>
