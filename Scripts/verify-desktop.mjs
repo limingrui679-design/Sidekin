@@ -43,8 +43,8 @@ requireCondition(lifecycle.includes("schemaVersion: 5") && lifecycle.includes("d
 
 const readme = await readFile(path.join(root, "README.md"), "utf8");
 requireCondition(
-  readme.includes('<a href="docs/readme/poster-arena-convergence.png"><img src="docs/readme/poster-arena-convergence.jpg"') && readme.includes('width="100%"'),
-  "Arena Convergence must remain the full-width homepage poster."
+  readme.includes("showcase/hatchling.webp") && readme.includes("https://limingrui679-design.github.io/Sidekin/"),
+  "README must expose the companion replay and portable stage artwork."
 );
 const visualGallery = readme.split("## Visual gallery")[1]?.split("## At a glance")[0] ?? "";
 requireCondition(!visualGallery.includes("<table>"), "Supporting posters must remain full-width instead of returning to a compact table.");
@@ -110,3 +110,10 @@ requireCondition(workflow.includes("npm run make") && workflow.includes("actions
 requireCondition(workflow.includes("node Scripts/verify-expansion-plan.mjs --full"), "Desktop CI must verify the completed expansion before packaging.");
 
 console.log("Verified the Arena homepage poster, eight full-width themes, secure shared desktop runtime, retired cosmetic slots, 13 motions, one tag-based catalog with 200 lineages and 1,000 forms, and macOS/Windows packaging gates.");
+
+// Compare the public replay bundle with the desktop lifecycle source at every build.
+const { build } = await import("esbuild");
+const replay = await build({
+  absWorkingDir:root,entryPoints:["src/shared/lifecycle.ts"],bundle:true,format:"esm",target:"es2022",write:false
+});
+requireCondition(replay.outputFiles[0].text === await readFile(path.join(root,"showcase/lifecycle.mjs"),"utf8"), "Rebuild the showcase lifecycle bundle when desktop rules change.");

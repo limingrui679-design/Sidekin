@@ -1,34 +1,12 @@
-<div align="center">
-  <a href="docs/readme/poster-arena-convergence.png"><img src="docs/readme/poster-arena-convergence.jpg" alt="Arena Convergence — Sidekin creatures charging through a cosmic arena" width="100%"></a>
-  <br><br>
-</div>
+# Sidekin
 
-<h1 align="center">Sidekin</h1>
+A desktop companion reacts to local coding tasks and grows as you work. Start a task, finish it, then replay the same notification to see how the desktop rules count experience once.
 
-<p align="center"><a href="https://limingrui679-design.github.io/Sidekin/">Explore the companion rules</a></p>
+[**Play the interactive task replay**](https://limingrui679-design.github.io/Sidekin/) · [Get the desktop app](https://github.com/limingrui679-design/Sidekin/releases) · [Quick start](#quick-start)
 
-<div align="center">
-  <img src="docs/readme/app-icon-readme.png" alt="Sidekin app icon" width="96">
-  <br>
-  <img src="https://img.shields.io/badge/macOS-13%2B-0b1026?style=flat-square&logo=apple&logoColor=white" alt="macOS 13 or newer">
-  <img src="https://img.shields.io/badge/Windows-10%2F11-0b1026?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10 and 11">
-  <img src="https://img.shields.io/badge/Electron-43-47848f?style=flat-square&logo=electron&logoColor=white" alt="Electron 43">
-  <a href="https://github.com/limingrui679-design/Sidekin/actions/workflows/desktop.yml"><img src="https://github.com/limingrui679-design/Sidekin/actions/workflows/desktop.yml/badge.svg" alt="macOS and Windows desktop verification"></a>
-  <a href="https://github.com/limingrui679-design/Sidekin/actions/workflows/codeql.yml"><img src="https://github.com/limingrui679-design/Sidekin/actions/workflows/codeql.yml/badge.svg" alt="CodeQL analysis"></a>
-  <img src="https://img.shields.io/badge/lineages-200-26c6c3?style=flat-square" alt="200 lineages">
-  <img src="https://img.shields.io/badge/forms-1%2C000-8b5cf6?style=flat-square" alt="1,000 forms">
-  <br><br>
-  <strong>Follow background Codex tasks through a desktop companion that reacts as you work.</strong>
-  <br>
-  Task activity and companion saves stay on your device.
-  <br><br>
-  <a href="#why-sidekin">Why Sidekin</a> ·
-  <a href="#quick-start">Quick start</a> ·
-  <a href="#how-sidekin-works">Workflow</a> ·
-  <a href="#visual-gallery">Gallery</a> ·
-  <a href="#privacy-boundary">Privacy</a> ·
-  <a href="#verification">Verification</a>
-</div>
+<a href="https://limingrui679-design.github.io/Sidekin/"><img src="showcase/hatchling.webp" alt="The lantern jelly drake after hatching" height="156"></a>
+
+The default snapshot begins at zero experience. Finishing a task earns 15 XP, feeding adds seven, and the egg hatches at 20. Try each step using the same lifecycle code as the desktop app. Task activity and saves stay on your device.
 
 ## Why Sidekin
 
