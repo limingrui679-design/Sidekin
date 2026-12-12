@@ -1,0 +1,51 @@
+{
+  "historyRuns": 220,
+  "followUpRuns": 55,
+  "rows": [
+    {
+      "ageSeconds": 60,
+      "eligible": 55,
+      "issued": 55,
+      "conditionalMaeSeconds": 118,
+      "baselineMaeSeconds": 118,
+      "upperIssued": 55,
+      "upperCovered": 52
+    },
+    {
+      "ageSeconds": 180,
+      "eligible": 55,
+      "issued": 55,
+      "conditionalMaeSeconds": 117.9,
+      "baselineMaeSeconds": 117.7,
+      "upperIssued": 55,
+      "upperCovered": 52
+    },
+    {
+      "ageSeconds": 300,
+      "eligible": 55,
+      "issued": 55,
+      "conditionalMaeSeconds": 117.8,
+      "baselineMaeSeconds": 117.7,
+      "upperIssued": 55,
+      "upperCovered": 52
+    },
+    {
+      "ageSeconds": 420,
+      "eligible": 35,
+      "issued": 35,
+      "conditionalMaeSeconds": 70,
+      "baselineMaeSeconds": 66.5,
+      "upperIssued": 35,
+      "upperCovered": 32
+    },
+    {
+      "ageSeconds": 600,
+      "eligible": 4,
+      "issued": 4,
+      "conditionalMaeSeconds": 94.5,
+      "baselineMaeSeconds": 112.5,
+      "upperIssued": 4,
+      "upperCovered": 2
+    }
+  ]
+}
