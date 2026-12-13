@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 282" role="img" aria-labelledby="title desc">
+<title id="title">How often did the upper bound hold? · Hosted · 15 s</title><desc id="desc">Coverage (%). Flat 74.07, Pooled survival 79.01, By task or OS 79.01</desc>
+<rect width="100%" height="100%" rx="14" fill="#f5f7f4"/><g font-family="Arial, sans-serif" fill="#172f3a">
+<text x="28" y="43" font-size="26" font-weight="bold">How often did the upper bound hold?</text><text x="28" y="78" font-size="20">Hosted · 15 s · Coverage (%)</text>
+<text x="28" y="129" font-size="20">Flat</text><rect x="261" y="111" width="488" height="20" fill="#dde5e3"/><rect x="261.00" y="111" width="361.48" height="20" fill="#5e4186"/><path d="M261.00 106v30" stroke="#263f49"/><text x="865" y="129" text-anchor="end" font-size="21" font-weight="bold">74.07</text>
+<text x="28" y="179" font-size="20">Pooled survival</text><rect x="261" y="161" width="488" height="20" fill="#dde5e3"/><rect x="261.00" y="161" width="385.58" height="20" fill="#5e4186"/><path d="M261.00 156v30" stroke="#263f49"/><text x="865" y="179" text-anchor="end" font-size="21" font-weight="bold">79.01</text>
+<text x="28" y="229" font-size="20">By task or OS</text><rect x="261" y="211" width="488" height="20" fill="#dde5e3"/><rect x="261.00" y="211" width="385.58" height="20" fill="#5e4186"/><path d="M261.00 206v30" stroke="#263f49"/><text x="865" y="229" text-anchor="end" font-size="21" font-weight="bold">79.01</text>
+</g></svg>

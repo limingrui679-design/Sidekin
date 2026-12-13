@@ -1,0 +1,571 @@
+{
+  "cli": {
+    "matched": {
+      "n": 69,
+      "metrics": [
+        {
+          "covered": 11,
+          "loss": 41.42029
+        },
+        {
+          "covered": 51,
+          "loss": 21.982609
+        },
+        {
+          "covered": 57,
+          "loss": 21.93913
+        }
+      ]
+    },
+    "all": {
+      "n": 80,
+      "metrics": [
+        {
+          "covered": 11,
+          "loss": 42.425
+        },
+        {
+          "covered": 58,
+          "loss": 21.9975
+        },
+        {
+          "covered": 64,
+          "loss": 21.96
+        }
+      ]
+    },
+    "sparse": {
+      "n": 11,
+      "metrics": [
+        {
+          "covered": 0,
+          "loss": 48.727273
+        },
+        {
+          "covered": 7,
+          "loss": 22.090909
+        },
+        {
+          "covered": 7,
+          "loss": 22.090909
+        }
+      ]
+    },
+    "flatFallback": 0
+  },
+  "methods": [
+    "Flat",
+    "Pooled survival",
+    "By task or OS"
+  ],
+  "sha256": {
+    "jobs": "beaca4fa94bf2b26ebcc1a7308d2904cba0fa347f41b2b5549ee4ec925812c4d",
+    "desktop": "e73c807c31bbbe7330bca9ca975ac7f7d32e066baac1d0cef74da613ac8af4d0"
+  },
+  "rows": [
+    {
+      "name": "Hosted",
+      "landmark": 5,
+      "unit": "s",
+      "test": 1788220800000,
+      "starts": 87,
+      "n": 87,
+      "local": 87,
+      "global": 87,
+      "metrics": [
+        {
+          "coverage": 0.758621,
+          "loss": 7.278161,
+          "bound": 56.264368
+        },
+        {
+          "coverage": 0.770115,
+          "loss": 7.289655,
+          "bound": 56.37931
+        },
+        {
+          "coverage": 0.758621,
+          "loss": 4.788506,
+          "bound": 50.08046
+        }
+      ],
+      "byGroup": {
+        "windows": {
+          "n": 29,
+          "local": 29,
+          "global": 29,
+          "metrics": [
+            {
+              "coverage": 0.413793,
+              "loss": 9.17931,
+              "bound": 56.275862
+            },
+            {
+              "coverage": 0.413793,
+              "loss": 9.17931,
+              "bound": 56.275862
+            },
+            {
+              "coverage": 0.931034,
+              "loss": 5.227586,
+              "bound": 86.689655
+            }
+          ]
+        },
+        "macos": {
+          "n": 29,
+          "local": 29,
+          "global": 29,
+          "metrics": [
+            {
+              "coverage": 0.862069,
+              "loss": 5.234483,
+              "bound": 56.241379
+            },
+            {
+              "coverage": 0.896552,
+              "loss": 5.268966,
+              "bound": 56.586207
+            },
+            {
+              "coverage": 0.517241,
+              "loss": 6.841379,
+              "bound": 36.689655
+            }
+          ]
+        },
+        "ubuntu": {
+          "n": 29,
+          "local": 29,
+          "global": 29,
+          "metrics": [
+            {
+              "coverage": 1,
+              "loss": 7.42069,
+              "bound": 56.275862
+            },
+            {
+              "coverage": 1,
+              "loss": 7.42069,
+              "bound": 56.275862
+            },
+            {
+              "coverage": 0.827586,
+              "loss": 2.296552,
+              "bound": 26.862069
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Hosted",
+      "landmark": 15,
+      "unit": "s",
+      "test": 1788220800000,
+      "starts": 87,
+      "n": 81,
+      "local": 81,
+      "global": 81,
+      "metrics": [
+        {
+          "coverage": 0.740741,
+          "loss": 7.096296,
+          "bound": 46.197531
+        },
+        {
+          "coverage": 0.790123,
+          "loss": 7.098765,
+          "bound": 49.17284
+        },
+        {
+          "coverage": 0.790123,
+          "loss": 4.622222,
+          "bound": 43.271605
+        }
+      ],
+      "byGroup": {
+        "windows": {
+          "n": 29,
+          "local": 29,
+          "global": 29,
+          "metrics": [
+            {
+              "coverage": 0.413793,
+              "loss": 9.206897,
+              "bound": 46.241379
+            },
+            {
+              "coverage": 0.482759,
+              "loss": 8.303448,
+              "bound": 49.137931
+            },
+            {
+              "coverage": 0.931034,
+              "loss": 5.227586,
+              "bound": 76.689655
+            }
+          ]
+        },
+        "macos": {
+          "n": 28,
+          "local": 28,
+          "global": 28,
+          "metrics": [
+            {
+              "coverage": 0.857143,
+              "loss": 5.085714,
+              "bound": 46.214286
+            },
+            {
+              "coverage": 0.928571,
+              "loss": 5.571429,
+              "bound": 49.535714
+            },
+            {
+              "coverage": 0.535714,
+              "loss": 6.342857,
+              "bound": 28.392857
+            }
+          ]
+        },
+        "ubuntu": {
+          "n": 24,
+          "local": 24,
+          "global": 24,
+          "metrics": [
+            {
+              "coverage": 1,
+              "loss": 6.891667,
+              "bound": 46.125
+            },
+            {
+              "coverage": 1,
+              "loss": 7.425,
+              "bound": 48.791667
+            },
+            {
+              "coverage": 0.916667,
+              "loss": 1.883333,
+              "bound": 20.25
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Hosted",
+      "landmark": 30,
+      "unit": "s",
+      "test": 1788220800000,
+      "starts": 87,
+      "n": 51,
+      "local": 51,
+      "global": 51,
+      "metrics": [
+        {
+          "coverage": 0.588235,
+          "loss": 6.788235,
+          "bound": 31.196078
+        },
+        {
+          "coverage": 0.921569,
+          "loss": 5.686275,
+          "bound": 54.509804
+        },
+        {
+          "coverage": 0.882353,
+          "loss": 4.305882,
+          "bound": 45.54902
+        }
+      ],
+      "byGroup": {
+        "windows": {
+          "n": 29,
+          "local": 29,
+          "global": 29,
+          "metrics": [
+            {
+              "coverage": 0.413793,
+              "loss": 9.206897,
+              "bound": 31.241379
+            },
+            {
+              "coverage": 0.862069,
+              "loss": 4.42069,
+              "bound": 54.37931
+            },
+            {
+              "coverage": 0.931034,
+              "loss": 5.227586,
+              "bound": 61.689655
+            }
+          ]
+        },
+        "ubuntu": {
+          "n": 6,
+          "local": 6,
+          "global": 6,
+          "metrics": [
+            {
+              "coverage": 1,
+              "loss": 5.166667,
+              "bound": 31.166667
+            },
+            {
+              "coverage": 1,
+              "loss": 10,
+              "bound": 55.333333
+            },
+            {
+              "coverage": 1,
+              "loss": 1.466667,
+              "bound": 12.666667
+            }
+          ]
+        },
+        "macos": {
+          "n": 16,
+          "local": 16,
+          "global": 16,
+          "metrics": [
+            {
+              "coverage": 0.75,
+              "loss": 3.0125,
+              "bound": 31.125
+            },
+            {
+              "coverage": 1,
+              "loss": 6.3625,
+              "bound": 54.4375
+            },
+            {
+              "coverage": 0.75,
+              "loss": 3.7,
+              "bound": 28.625
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Desktop",
+      "landmark": 100,
+      "unit": "ms",
+      "test": 18825,
+      "starts": 120,
+      "n": 120,
+      "local": 120,
+      "global": 120,
+      "metrics": [
+        {
+          "coverage": 0.816667,
+          "loss": 35.183333,
+          "bound": 382.016667
+        },
+        {
+          "coverage": 0.816667,
+          "loss": 35.183333,
+          "bound": 382.016667
+        },
+        {
+          "coverage": 0.858333,
+          "loss": 1.366667,
+          "bound": 211.516667
+        }
+      ],
+      "byGroup": {
+        "audit": {
+          "n": 40,
+          "local": 40,
+          "global": 40,
+          "metrics": [
+            {
+              "coverage": 1,
+              "loss": 35.17,
+              "bound": 382
+            },
+            {
+              "coverage": 1,
+              "loss": 35.17,
+              "bound": 382
+            },
+            {
+              "coverage": 0.825,
+              "loss": 0.695,
+              "bound": 207.875
+            }
+          ]
+        },
+        "types": {
+          "n": 40,
+          "local": 40,
+          "global": 40,
+          "metrics": [
+            {
+              "coverage": 1,
+              "loss": 68.68,
+              "bound": 382.05
+            },
+            {
+              "coverage": 1,
+              "loss": 68.68,
+              "bound": 382.05
+            },
+            {
+              "coverage": 0.8,
+              "loss": 2.25,
+              "bound": 39.775
+            }
+          ]
+        },
+        "tests": {
+          "n": 40,
+          "local": 40,
+          "global": 40,
+          "metrics": [
+            {
+              "coverage": 0.45,
+              "loss": 1.7,
+              "bound": 382
+            },
+            {
+              "coverage": 0.45,
+              "loss": 1.7,
+              "bound": 382
+            },
+            {
+              "coverage": 0.95,
+              "loss": 1.155,
+              "bound": 386.9
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Desktop",
+      "landmark": 200,
+      "unit": "ms",
+      "test": 18825,
+      "starts": 120,
+      "n": 80,
+      "local": 80,
+      "global": 80,
+      "metrics": [
+        {
+          "coverage": 0.725,
+          "loss": 18.435,
+          "bound": 282
+        },
+        {
+          "coverage": 0.9,
+          "loss": 18.3675,
+          "bound": 284.725
+        },
+        {
+          "coverage": 0.8875,
+          "loss": 0.925,
+          "bound": 197.3875
+        }
+      ],
+      "byGroup": {
+        "audit": {
+          "n": 40,
+          "local": 40,
+          "global": 40,
+          "metrics": [
+            {
+              "coverage": 1,
+              "loss": 35.17,
+              "bound": 282
+            },
+            {
+              "coverage": 1,
+              "loss": 35.72,
+              "bound": 284.75
+            },
+            {
+              "coverage": 0.825,
+              "loss": 0.695,
+              "bound": 107.875
+            }
+          ]
+        },
+        "tests": {
+          "n": 40,
+          "local": 40,
+          "global": 40,
+          "metrics": [
+            {
+              "coverage": 0.45,
+              "loss": 1.7,
+              "bound": 282
+            },
+            {
+              "coverage": 0.8,
+              "loss": 1.015,
+              "bound": 284.7
+            },
+            {
+              "coverage": 0.95,
+              "loss": 1.155,
+              "bound": 286.9
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Desktop",
+      "landmark": 400,
+      "unit": "ms",
+      "test": 18825,
+      "starts": 120,
+      "n": 40,
+      "local": 40,
+      "global": 40,
+      "metrics": [
+        {
+          "coverage": 0.45,
+          "loss": 1.7,
+          "bound": 82
+        },
+        {
+          "coverage": 0.95,
+          "loss": 1.095,
+          "bound": 86.6
+        },
+        {
+          "coverage": 0.95,
+          "loss": 1.155,
+          "bound": 86.9
+        }
+      ],
+      "byGroup": {
+        "tests": {
+          "n": 40,
+          "local": 40,
+          "global": 40,
+          "metrics": [
+            {
+              "coverage": 0.45,
+              "loss": 1.7,
+              "bound": 82
+            },
+            {
+              "coverage": 0.95,
+              "loss": 1.095,
+              "bound": 86.6
+            },
+            {
+              "coverage": 0.95,
+              "loss": 1.155,
+              "bound": 86.9
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
