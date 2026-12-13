@@ -1,0 +1,983 @@
+{
+  "sha256": "11d1f0814934a141d2c5e77c4a81c4f3ddc389aa341e6f00b21c661236592006",
+  "runs": 566,
+  "methods": [
+    "All completions",
+    "Survival",
+    "Delayed correction"
+  ],
+  "rows": [
+    {
+      "minute": 1,
+      "eligible": 422,
+      "paired": 422,
+      "metrics": [
+        {
+          "within": 326,
+          "coverage": 0.772512,
+          "pinball": 22.260664,
+          "bound": 530.836493
+        },
+        {
+          "within": 326,
+          "coverage": 0.772512,
+          "pinball": 22.262559,
+          "bound": 530.845972
+        },
+        {
+          "within": 344,
+          "coverage": 0.815166,
+          "pinball": 21.647867,
+          "bound": 541.718009
+        }
+      ],
+      "slices": [
+        {
+          "month": 6,
+          "eligible": 44,
+          "paired": 44,
+          "metrics": [
+            {
+              "within": 29,
+              "coverage": 0.659091,
+              "pinball": 18.259091,
+              "bound": 498.25
+            },
+            {
+              "within": 29,
+              "coverage": 0.659091,
+              "pinball": 18.259091,
+              "bound": 498.25
+            },
+            {
+              "within": 33,
+              "coverage": 0.75,
+              "pinball": 16.845455,
+              "bound": 513
+            }
+          ]
+        },
+        {
+          "month": 7,
+          "eligible": 81,
+          "paired": 81,
+          "metrics": [
+            {
+              "within": 67,
+              "coverage": 0.82716,
+              "pinball": 22.380247,
+              "bound": 514.209877
+            },
+            {
+              "within": 67,
+              "coverage": 0.82716,
+              "pinball": 22.382716,
+              "bound": 514.222222
+            },
+            {
+              "within": 69,
+              "coverage": 0.851852,
+              "pinball": 23.590123,
+              "bound": 542.54321
+            }
+          ]
+        },
+        {
+          "month": 8,
+          "eligible": 75,
+          "paired": 75,
+          "metrics": [
+            {
+              "within": 58,
+              "coverage": 0.773333,
+              "pinball": 14.866667,
+              "bound": 516.16
+            },
+            {
+              "within": 58,
+              "coverage": 0.773333,
+              "pinball": 14.872,
+              "bound": 516.186667
+            },
+            {
+              "within": 57,
+              "coverage": 0.76,
+              "pinball": 15.72,
+              "bound": 511.093333
+            }
+          ]
+        },
+        {
+          "month": 9,
+          "eligible": 77,
+          "paired": 77,
+          "metrics": [
+            {
+              "within": 42,
+              "coverage": 0.545455,
+              "pinball": 20.945455,
+              "bound": 533.428571
+            },
+            {
+              "within": 42,
+              "coverage": 0.545455,
+              "pinball": 20.945455,
+              "bound": 533.428571
+            },
+            {
+              "within": 59,
+              "coverage": 0.766234,
+              "pinball": 18,
+              "bound": 567.597403
+            }
+          ]
+        },
+        {
+          "month": 10,
+          "eligible": 68,
+          "paired": 68,
+          "metrics": [
+            {
+              "within": 56,
+              "coverage": 0.823529,
+              "pinball": 22.229412,
+              "bound": 562.882353
+            },
+            {
+              "within": 56,
+              "coverage": 0.823529,
+              "pinball": 22.232353,
+              "bound": 562.897059
+            },
+            {
+              "within": 61,
+              "coverage": 0.897059,
+              "pinball": 23.782353,
+              "bound": 588.661765
+            }
+          ]
+        },
+        {
+          "month": 11,
+          "eligible": 55,
+          "paired": 55,
+          "metrics": [
+            {
+              "within": 52,
+              "coverage": 0.945455,
+              "pinball": 34.36,
+              "bound": 556.272727
+            },
+            {
+              "within": 52,
+              "coverage": 0.945455,
+              "pinball": 34.36,
+              "bound": 556.272727
+            },
+            {
+              "within": 46,
+              "coverage": 0.836364,
+              "pinball": 31.509091,
+              "bound": 530.472727
+            }
+          ]
+        },
+        {
+          "month": 12,
+          "eligible": 22,
+          "paired": 22,
+          "metrics": [
+            {
+              "within": 22,
+              "coverage": 1,
+              "pinball": 29.481818,
+              "bound": 535.545455
+            },
+            {
+              "within": 22,
+              "coverage": 1,
+              "pinball": 29.481818,
+              "bound": 535.545455
+            },
+            {
+              "within": 19,
+              "coverage": 0.863636,
+              "pinball": 25.827273,
+              "bound": 492.954545
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "minute": 3,
+      "eligible": 422,
+      "paired": 422,
+      "metrics": [
+        {
+          "within": 326,
+          "coverage": 0.772512,
+          "pinball": 22.263507,
+          "bound": 410.850711
+        },
+        {
+          "within": 326,
+          "coverage": 0.772512,
+          "pinball": 22.267773,
+          "bound": 410.872038
+        },
+        {
+          "within": 344,
+          "coverage": 0.815166,
+          "pinball": 21.663507,
+          "bound": 421.654028
+        }
+      ],
+      "slices": [
+        {
+          "month": 6,
+          "eligible": 44,
+          "paired": 44,
+          "metrics": [
+            {
+              "within": 29,
+              "coverage": 0.659091,
+              "pinball": 18.3,
+              "bound": 378.454545
+            },
+            {
+              "within": 29,
+              "coverage": 0.659091,
+              "pinball": 18.3,
+              "bound": 378.454545
+            },
+            {
+              "within": 33,
+              "coverage": 0.75,
+              "pinball": 16.886364,
+              "bound": 393.204545
+            }
+          ]
+        },
+        {
+          "month": 7,
+          "eligible": 81,
+          "paired": 81,
+          "metrics": [
+            {
+              "within": 67,
+              "coverage": 0.82716,
+              "pinball": 22.382716,
+              "bound": 394.222222
+            },
+            {
+              "within": 67,
+              "coverage": 0.82716,
+              "pinball": 22.385185,
+              "bound": 394.234568
+            },
+            {
+              "within": 69,
+              "coverage": 0.851852,
+              "pinball": 23.703704,
+              "bound": 422.37037
+            }
+          ]
+        },
+        {
+          "month": 8,
+          "eligible": 75,
+          "paired": 75,
+          "metrics": [
+            {
+              "within": 58,
+              "coverage": 0.773333,
+              "pinball": 14.866667,
+              "bound": 396.16
+            },
+            {
+              "within": 58,
+              "coverage": 0.773333,
+              "pinball": 14.882667,
+              "bound": 396.24
+            },
+            {
+              "within": 57,
+              "coverage": 0.76,
+              "pinball": 15.730667,
+              "bound": 391.146667
+            }
+          ]
+        },
+        {
+          "month": 9,
+          "eligible": 77,
+          "paired": 77,
+          "metrics": [
+            {
+              "within": 42,
+              "coverage": 0.545455,
+              "pinball": 20.945455,
+              "bound": 413.428571
+            },
+            {
+              "within": 42,
+              "coverage": 0.545455,
+              "pinball": 20.945455,
+              "bound": 413.428571
+            },
+            {
+              "within": 59,
+              "coverage": 0.766234,
+              "pinball": 18,
+              "bound": 447.597403
+            }
+          ]
+        },
+        {
+          "month": 10,
+          "eligible": 68,
+          "paired": 68,
+          "metrics": [
+            {
+              "within": 56,
+              "coverage": 0.823529,
+              "pinball": 22.235294,
+              "bound": 442.911765
+            },
+            {
+              "within": 56,
+              "coverage": 0.823529,
+              "pinball": 22.238235,
+              "bound": 442.926471
+            },
+            {
+              "within": 61,
+              "coverage": 0.897059,
+              "pinball": 23.788235,
+              "bound": 468.691176
+            }
+          ]
+        },
+        {
+          "month": 11,
+          "eligible": 55,
+          "paired": 55,
+          "metrics": [
+            {
+              "within": 52,
+              "coverage": 0.945455,
+              "pinball": 34.338182,
+              "bound": 436.163636
+            },
+            {
+              "within": 52,
+              "coverage": 0.945455,
+              "pinball": 34.341818,
+              "bound": 436.181818
+            },
+            {
+              "within": 46,
+              "coverage": 0.836364,
+              "pinball": 31.407273,
+              "bound": 409.963636
+            }
+          ]
+        },
+        {
+          "month": 12,
+          "eligible": 22,
+          "paired": 22,
+          "metrics": [
+            {
+              "within": 22,
+              "coverage": 1,
+              "pinball": 29.481818,
+              "bound": 415.545455
+            },
+            {
+              "within": 22,
+              "coverage": 1,
+              "pinball": 29.481818,
+              "bound": 415.545455
+            },
+            {
+              "within": 19,
+              "coverage": 0.863636,
+              "pinball": 25.827273,
+              "bound": 372.954545
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "minute": 5,
+      "eligible": 422,
+      "paired": 422,
+      "metrics": [
+        {
+          "within": 326,
+          "coverage": 0.772512,
+          "pinball": 22.263507,
+          "bound": 290.850711
+        },
+        {
+          "within": 326,
+          "coverage": 0.772512,
+          "pinball": 22.264929,
+          "bound": 290.85782
+        },
+        {
+          "within": 344,
+          "coverage": 0.815166,
+          "pinball": 21.671564,
+          "bound": 301.765403
+        }
+      ],
+      "slices": [
+        {
+          "month": 6,
+          "eligible": 44,
+          "paired": 44,
+          "metrics": [
+            {
+              "within": 29,
+              "coverage": 0.659091,
+              "pinball": 18.3,
+              "bound": 258.454545
+            },
+            {
+              "within": 29,
+              "coverage": 0.659091,
+              "pinball": 18.3,
+              "bound": 258.454545
+            },
+            {
+              "within": 33,
+              "coverage": 0.75,
+              "pinball": 16.890909,
+              "bound": 273.227273
+            }
+          ]
+        },
+        {
+          "month": 7,
+          "eligible": 81,
+          "paired": 81,
+          "metrics": [
+            {
+              "within": 67,
+              "coverage": 0.82716,
+              "pinball": 22.385185,
+              "bound": 274.234568
+            },
+            {
+              "within": 67,
+              "coverage": 0.82716,
+              "pinball": 22.385185,
+              "bound": 274.234568
+            },
+            {
+              "within": 69,
+              "coverage": 0.851852,
+              "pinball": 23.725926,
+              "bound": 302.481481
+            }
+          ]
+        },
+        {
+          "month": 8,
+          "eligible": 75,
+          "paired": 75,
+          "metrics": [
+            {
+              "within": 58,
+              "coverage": 0.773333,
+              "pinball": 14.861333,
+              "bound": 276.133333
+            },
+            {
+              "within": 58,
+              "coverage": 0.773333,
+              "pinball": 14.861333,
+              "bound": 276.133333
+            },
+            {
+              "within": 57,
+              "coverage": 0.76,
+              "pinball": 15.693333,
+              "bound": 271.36
+            }
+          ]
+        },
+        {
+          "month": 9,
+          "eligible": 77,
+          "paired": 77,
+          "metrics": [
+            {
+              "within": 42,
+              "coverage": 0.545455,
+              "pinball": 20.945455,
+              "bound": 293.428571
+            },
+            {
+              "within": 42,
+              "coverage": 0.545455,
+              "pinball": 20.945455,
+              "bound": 293.428571
+            },
+            {
+              "within": 59,
+              "coverage": 0.766234,
+              "pinball": 18,
+              "bound": 327.597403
+            }
+          ]
+        },
+        {
+          "month": 10,
+          "eligible": 68,
+          "paired": 68,
+          "metrics": [
+            {
+              "within": 56,
+              "coverage": 0.823529,
+              "pinball": 22.238235,
+              "bound": 322.926471
+            },
+            {
+              "within": 56,
+              "coverage": 0.823529,
+              "pinball": 22.238235,
+              "bound": 322.926471
+            },
+            {
+              "within": 61,
+              "coverage": 0.897059,
+              "pinball": 23.858824,
+              "bound": 349.044118
+            }
+          ]
+        },
+        {
+          "month": 11,
+          "eligible": 55,
+          "paired": 55,
+          "metrics": [
+            {
+              "within": 52,
+              "coverage": 0.945455,
+              "pinball": 34.338182,
+              "bound": 316.163636
+            },
+            {
+              "within": 52,
+              "coverage": 0.945455,
+              "pinball": 34.349091,
+              "bound": 316.218182
+            },
+            {
+              "within": 46,
+              "coverage": 0.836364,
+              "pinball": 31.396364,
+              "bound": 289.909091
+            }
+          ]
+        },
+        {
+          "month": 12,
+          "eligible": 22,
+          "paired": 22,
+          "metrics": [
+            {
+              "within": 22,
+              "coverage": 1,
+              "pinball": 29.481818,
+              "bound": 295.545455
+            },
+            {
+              "within": 22,
+              "coverage": 1,
+              "pinball": 29.481818,
+              "bound": 295.545455
+            },
+            {
+              "within": 19,
+              "coverage": 0.863636,
+              "pinball": 25.827273,
+              "bound": 252.954545
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "minute": 7,
+      "eligible": 389,
+      "paired": 389,
+      "metrics": [
+        {
+          "within": 293,
+          "coverage": 0.753213,
+          "pinball": 20.126478,
+          "bound": 169.064267
+        },
+        {
+          "within": 294,
+          "coverage": 0.755784,
+          "pinball": 20.28072,
+          "bound": 170.156812
+        },
+        {
+          "within": 317,
+          "coverage": 0.81491,
+          "pinball": 19.983548,
+          "bound": 185.856041
+        }
+      ],
+      "slices": [
+        {
+          "month": 6,
+          "eligible": 44,
+          "paired": 44,
+          "metrics": [
+            {
+              "within": 29,
+              "coverage": 0.659091,
+              "pinball": 18.268182,
+              "bound": 138.295455
+            },
+            {
+              "within": 29,
+              "coverage": 0.659091,
+              "pinball": 18.295455,
+              "bound": 138.431818
+            },
+            {
+              "within": 34,
+              "coverage": 0.772727,
+              "pinball": 16.768182,
+              "bound": 153.863636
+            }
+          ]
+        },
+        {
+          "month": 7,
+          "eligible": 80,
+          "paired": 80,
+          "metrics": [
+            {
+              "within": 66,
+              "coverage": 0.825,
+              "pinball": 22.2475,
+              "bound": 154.2125
+            },
+            {
+              "within": 66,
+              "coverage": 0.825,
+              "pinball": 22.2575,
+              "bound": 154.2625
+            },
+            {
+              "within": 68,
+              "coverage": 0.85,
+              "pinball": 23.67,
+              "bound": 183.1375
+            }
+          ]
+        },
+        {
+          "month": 8,
+          "eligible": 75,
+          "paired": 75,
+          "metrics": [
+            {
+              "within": 58,
+              "coverage": 0.773333,
+              "pinball": 14.861333,
+              "bound": 156.133333
+            },
+            {
+              "within": 59,
+              "coverage": 0.786667,
+              "pinball": 14.856,
+              "bound": 156.44
+            },
+            {
+              "within": 58,
+              "coverage": 0.773333,
+              "pinball": 15.728,
+              "bound": 151.8
+            }
+          ]
+        },
+        {
+          "month": 9,
+          "eligible": 77,
+          "paired": 77,
+          "metrics": [
+            {
+              "within": 42,
+              "coverage": 0.545455,
+              "pinball": 20.945455,
+              "bound": 173.428571
+            },
+            {
+              "within": 42,
+              "coverage": 0.545455,
+              "pinball": 20.927273,
+              "bound": 173.727273
+            },
+            {
+              "within": 58,
+              "coverage": 0.753247,
+              "pinball": 18.116883,
+              "bound": 207.532468
+            }
+          ]
+        },
+        {
+          "month": 10,
+          "eligible": 65,
+          "paired": 65,
+          "metrics": [
+            {
+              "within": 53,
+              "coverage": 0.815385,
+              "pinball": 20.898462,
+              "bound": 202.615385
+            },
+            {
+              "within": 53,
+              "coverage": 0.815385,
+              "pinball": 20.932308,
+              "bound": 202.784615
+            },
+            {
+              "within": 57,
+              "coverage": 0.876923,
+              "pinball": 22.689231,
+              "bound": 230.107692
+            }
+          ]
+        },
+        {
+          "month": 11,
+          "eligible": 35,
+          "paired": 35,
+          "metrics": [
+            {
+              "within": 32,
+              "coverage": 0.914286,
+              "pinball": 25.897143,
+              "bound": 195.6
+            },
+            {
+              "within": 32,
+              "coverage": 0.914286,
+              "pinball": 26.64,
+              "bound": 201.314286
+            },
+            {
+              "within": 32,
+              "coverage": 0.914286,
+              "pinball": 24.931429,
+              "bound": 188.2
+            }
+          ]
+        },
+        {
+          "month": 12,
+          "eligible": 13,
+          "paired": 13,
+          "metrics": [
+            {
+              "within": 13,
+              "coverage": 1,
+              "pinball": 19.492308,
+              "bound": 174.153846
+            },
+            {
+              "within": 13,
+              "coverage": 1,
+              "pinball": 21.923077,
+              "bound": 186.307692
+            },
+            {
+              "within": 10,
+              "coverage": 0.769231,
+              "pinball": 16.938462,
+              "bound": 151.384615
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "minute": 10,
+      "eligible": 80,
+      "paired": 69,
+      "metrics": [
+        {
+          "within": 11,
+          "coverage": 0.15942,
+          "pinball": 41.42029,
+          "bound": 8.681159
+        },
+        {
+          "within": 51,
+          "coverage": 0.73913,
+          "pinball": 21.982609,
+          "bound": 85.695652
+        },
+        {
+          "within": 57,
+          "coverage": 0.826087,
+          "pinball": 21.93913,
+          "bound": 114.391304
+        }
+      ],
+      "slices": [
+        {
+          "month": 6,
+          "eligible": 6,
+          "paired": 0,
+          "metrics": []
+        },
+        {
+          "month": 7,
+          "eligible": 11,
+          "paired": 6,
+          "metrics": [
+            {
+              "within": 0,
+              "coverage": 0,
+              "pinball": 89.2,
+              "bound": 0
+            },
+            {
+              "within": 2,
+              "coverage": 0.333333,
+              "pinball": 28.7,
+              "bound": 114.166667
+            },
+            {
+              "within": 5,
+              "coverage": 0.833333,
+              "pinball": 17.666667,
+              "bound": 185.666667
+            }
+          ]
+        },
+        {
+          "month": 8,
+          "eligible": 9,
+          "paired": 9,
+          "metrics": [
+            {
+              "within": 0,
+              "coverage": 0,
+              "pinball": 43.2,
+              "bound": 0
+            },
+            {
+              "within": 9,
+              "coverage": 1,
+              "pinball": 19.177778,
+              "bound": 149.888889
+            },
+            {
+              "within": 9,
+              "coverage": 1,
+              "pinball": 28.222222,
+              "bound": 195.111111
+            }
+          ]
+        },
+        {
+          "month": 9,
+          "eligible": 29,
+          "paired": 29,
+          "metrics": [
+            {
+              "within": 1,
+              "coverage": 0.034483,
+              "pinball": 35.406897,
+              "bound": 2.655172
+            },
+            {
+              "within": 22,
+              "coverage": 0.758621,
+              "pinball": 19.924138,
+              "bound": 69.896552
+            },
+            {
+              "within": 23,
+              "coverage": 0.793103,
+              "pinball": 20.2,
+              "bound": 90.758621
+            }
+          ]
+        },
+        {
+          "month": 10,
+          "eligible": 21,
+          "paired": 21,
+          "metrics": [
+            {
+              "within": 9,
+              "coverage": 0.428571,
+              "pinball": 28.361905,
+              "bound": 21.761905
+            },
+            {
+              "within": 16,
+              "coverage": 0.761905,
+              "pinball": 18.209524,
+              "bound": 69.333333
+            },
+            {
+              "within": 17,
+              "coverage": 0.809524,
+              "pinball": 17.485714,
+              "bound": 88.333333
+            }
+          ]
+        },
+        {
+          "month": 11,
+          "eligible": 4,
+          "paired": 4,
+          "metrics": [
+            {
+              "within": 1,
+              "coverage": 0.25,
+              "pinball": 77.9,
+              "bound": 16.25
+            },
+            {
+              "within": 2,
+              "coverage": 0.5,
+              "pinball": 52.95,
+              "bound": 99
+            },
+            {
+              "within": 3,
+              "coverage": 0.75,
+              "pinball": 50.2,
+              "bound": 134
+            }
+          ]
+        },
+        {
+          "month": 12,
+          "eligible": 0,
+          "paired": 0,
+          "metrics": []
+        }
+      ]
+    }
+  ]
+}

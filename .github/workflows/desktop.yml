@@ -30,6 +30,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: node validation/replay.mjs --check
       - run: node Scripts/timing-transfer.mjs
       - run: node Scripts/verify-expansion-plan.mjs --full
       - if: runner.os == 'macOS'

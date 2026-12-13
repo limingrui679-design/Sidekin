@@ -8,6 +8,10 @@ A desktop companion follows local coding tasks. Start a build, finish it and rep
 
 The web replay runs the desktop lifecycle. Completing the first task earns 15 XP. A duplicate leaves the score at 15. Feeding adds seven, crossing the 20-XP hatching threshold. The desktop catalog contains 200 lineages with five forms each.
 
+**[Inspect timing calibration ↗](https://limingrui679-design.github.io/Sidekin/stress.html)** · 566 workflow runs · 5 checkpoints
+
+At minute ten, 80 runs were still active. Both methods could be compared on 69. Correcting for earlier misses raised coverage of the 80th percentile from 51 to 57 of those runs. [Methods and results](validation/README.md)
+
 ## How well do the time estimates transfer?
 
 With 220 earlier GitHub CLI workflow runs as history, the desktop estimator replayed **55 November runs** in timestamp order. At seven minutes it issued 35 forecasts, with 70.0 seconds mean absolute error against 66.5 for the historical-median baseline. At ten minutes only four attempts remained; errors were 94.5 and 112.5 seconds. The live view shows how many estimates could be issued at each age. [Replay the later workflow month](https://limingrui679-design.github.io/Sidekin/#follow-up) · [Timing protocol and source](docs/TASK_TIMING.md#november-follow-up)

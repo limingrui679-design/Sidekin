@@ -100,3 +100,8 @@
     grid-template-columns: minmax(5.4rem, 1.1fr) minmax(1.4rem, 1fr) auto;
   }
 }
+
+.intro {flex-wrap:wrap; justify-content:flex-start; column-gap:24px}
+.intro > div {flex-basis:100%}
+.intro > a {display:inline-flex;align-items:center;min-height:44px;white-space:normal}
+@media (max-width:720px) {.intro > a {display:flex;margin:0}}
