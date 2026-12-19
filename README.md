@@ -12,6 +12,10 @@ The web replay runs the desktop lifecycle. Completing the first task earns 15 XP
 
 At minute ten, 80 runs were still active. Both methods could be compared on 69. Correcting for earlier misses raised coverage of the 80th percentile from 51 to 57 of those runs. [Methods and results](validation/README.md)
 
+**[Should a new machine inherit the old timer? ↗](https://limingrui679-design.github.io/Sidekin/transfer.html#machines)** · 540 command runs · 6 hosted jobs
+
+At 100 ms, timing each command on its current runner cut 80th-percentile loss from 40.85 ms with a same-OS peer to 10.32 ms. The improvement held in all six jobs. The new bounds covered 288 of 324 test commands, above the nominal 80%. [Protocol, raw timings and replay](transfer/runners/)
+
 **[Compare three platforms ↗](https://limingrui679-design.github.io/Sidekin/transfer.html)** · 100 matched builds · 3 platforms · 180 local runs
 
 After 15 seconds, separating test jobs by platform reduces the 80th-percentile loss from 7.10 to 4.62 seconds. Both estimates cover 64 of 81 remaining runtimes. [Methods and results](transfer/README.md)

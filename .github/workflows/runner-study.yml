@@ -1,8 +1,6 @@
 name: Matched Sidekin command timings
 on:
   workflow_dispatch:
-  push:
-    branches: [evidence/sidekin-machine-transfer]
 permissions:
   contents: read
 jobs:

@@ -1,5 +1,7 @@
 # How long will this task take?
 
+[New: six hosted jobs repeat the same Sidekin commands. Is a shared OS enough to transfer timing estimates?](runners/)
+
 100 matched builds · 3 platforms · 180 local runs
 
 After 15 seconds, separating test jobs by platform reduces the 80th-percentile loss from 7.10 to 4.62 seconds. Both estimates cover 64 of 81 remaining runtimes.

@@ -40,5 +40,26 @@
 <nav class="links" aria-label="Evidence"><a href="transfer.json" download="side-results.json">Download results ↓</a>
 <a href="https://github.com/limingrui679-design/Sidekin/tree/main/transfer">Reproduce this study ↗</a><a href="https://github.com/rust-lang/rustlings/actions/workflows/rust.yml">Rustlings actions ↗</a><a href="stress.html">Previous study →</a></nav>
 <details><summary>How the comparison works</summary><ol><li>Match 100 successful Rustlings attempts on Ubuntu, Windows and macOS. Replay start, finish and query events in time order. Evaluate September 2026 onward. Each job starts its own clock.</li><li>Rotate three commands through all six orders on one Apple silicon Mac. Warm up on 20 blocks, then test 40. Compare unconditional, pooled survival and group-specific estimates. Fall back to pooled, then unconditional if needed.</li><li>Score all jobs still active. Coverage counts upper bounds that held. Quantile loss charges four times as much for late completion as for an equally early finish. On the original CLI archive, fall back to pooled estimates for the 11 cases without delayed correction.</li></ol></details>
+<section id="machines" class="card" aria-labelledby="machine-title" style="margin-top:24px">
+<p class="kicker">Six hosted jobs · 540 command runs · 324 held out</p>
+<h2 id="machine-title">Should a new machine inherit the old timer?</h2>
+<p class="hint">The same OS was not enough. In all six jobs, using the current runner’s first 12 timings for each command gave the lowest loss. No fallback was needed at 100 ms.</p>
+<div class="split">
+<figure><figcaption>80th-percentile loss at 100 ms · lower is better (ms)</figcaption>
+<div class="line"><span>Local Mac</span><div class="track"><i style="width:98.34%"></i></div><b>78.67</b></div>
+<div class="line"><span>Same OS</span><div class="track"><i style="width:51.06%"></i></div><b>40.85</b></div>
+<div class="line"><span>Same command here</span><div class="track"><i style="width:12.9%"></i></div><b>10.32</b></div>
+<div class="line"><span>All commands here</span><div class="track"><i style="width:67.77%"></i></div><b>54.22</b></div>
+</figure>
+<table><caption>Loss by execution environment (ms)</caption>
+<thead><tr><th scope="col">Test OS</th><th scope="col">Peer job</th><th scope="col">Same command here</th><th scope="col">All commands here</th></tr></thead>
+<tbody>
+<tr><th scope="row">macOS</th><td data-name="Peer job">41.82</td><td data-name="Same command here">17.86</td><td data-name="All commands here">58.69</td></tr>
+<tr><th scope="row">Windows</th><td data-name="Peer job">58.19</td><td data-name="Same command here">7.15</td><td data-name="All commands here">68.95</td></tr>
+<tr><th scope="row">Ubuntu</th><td data-name="Peer job">22.54</td><td data-name="Same command here">5.96</td><td data-name="All commands here">35.01</td></tr>
+</tbody></table></div>
+<aside><b>Coverage</b> The current runner’s command-specific bounds held for 288 of 324 calls (88.9%). A peer on the same OS covered 178 (54.9%). At 400 ms only 118 calls remained, and the advantage over pooling disappeared on Windows and Ubuntu.</aside>
+<p class="hint"><a href="https://github.com/limingrui679-design/Sidekin/tree/main/transfer/runners">Raw timings and protocol ↗</a> · <a href="https://github.com/limingrui679-design/Sidekin/actions/runs/50466140167">View all six jobs ↗</a></p>
+</section>
 </main><footer>Study data · SHA-256 7d41277052aafc <a href="https://github.com/limingrui679-design/Sidekin">GitHub repository ↗</a></footer>
 </body></html>

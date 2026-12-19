@@ -1,0 +1,877 @@
+{
+  "source": "bde6ff06460a2ecb40c8e9949e3472970f2f3885",
+  "workflow": "https://github.com/limingrui679-design/Sidekin/actions/runs/50466140167",
+  "measured": 540,
+  "reference": 216,
+  "test": 324,
+  "checkpoints": [
+    {
+      "elapsed": 100,
+      "all": {
+        "n": 324,
+        "localMac": {
+          "lossMs": 78.6673,
+          "covered": 76,
+          "coverage": 0.2346,
+          "fallback": 0
+        },
+        "sibling": {
+          "lossMs": 40.8488,
+          "covered": 178,
+          "coverage": 0.5494,
+          "fallback": 0
+        },
+        "destination": {
+          "lossMs": 10.3241,
+          "covered": 288,
+          "coverage": 0.8889,
+          "fallback": 0
+        },
+        "pooled": {
+          "lossMs": 54.2191,
+          "covered": 277,
+          "coverage": 0.8549,
+          "fallback": 0
+        }
+      },
+      "byOS": {
+        "macos": {
+          "arch": "arm64",
+          "a": {
+            "n": 54,
+            "localMac": {
+              "lossMs": 134.5333,
+              "covered": 0,
+              "coverage": 0,
+              "fallback": 0
+            },
+            "sibling": {
+              "lossMs": 48.1111,
+              "covered": 16,
+              "coverage": 0.2963,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 22.3111,
+              "covered": 45,
+              "coverage": 0.8333,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 69.4519,
+              "covered": 45,
+              "coverage": 0.8333,
+              "fallback": 0
+            }
+          },
+          "b": {
+            "n": 54,
+            "localMac": {
+              "lossMs": 59.6296,
+              "covered": 3,
+              "coverage": 0.0556,
+              "fallback": 0
+            },
+            "sibling": {
+              "lossMs": 35.537,
+              "covered": 54,
+              "coverage": 1,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 13.4111,
+              "covered": 44,
+              "coverage": 0.8148,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 47.9333,
+              "covered": 41,
+              "coverage": 0.7593,
+              "fallback": 0
+            }
+          },
+          "combined": {
+            "n": 108,
+            "localMac": {
+              "lossMs": 97.0815,
+              "covered": 3,
+              "coverage": 0.0278,
+              "fallback": 0
+            },
+            "sibling": {
+              "lossMs": 41.8241,
+              "covered": 70,
+              "coverage": 0.6481,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 17.8611,
+              "covered": 89,
+              "coverage": 0.8241,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 58.6926,
+              "covered": 86,
+              "coverage": 0.7963,
+              "fallback": 0
+            }
+          }
+        },
+        "windows": {
+          "arch": "AMD64",
+          "a": {
+            "n": 54,
+            "localMac": {
+              "lossMs": 158.1778,
+              "covered": 0,
+              "coverage": 0,
+              "fallback": 0
+            },
+            "sibling": {
+              "lossMs": 83.5111,
+              "covered": 0,
+              "coverage": 0,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 9.3148,
+              "covered": 53,
+              "coverage": 0.9815,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 78.6222,
+              "covered": 51,
+              "coverage": 0.9444,
+              "fallback": 0
+            }
+          },
+          "b": {
+            "n": 54,
+            "localMac": {
+              "lossMs": 76.5593,
+              "covered": 18,
+              "coverage": 0.3333,
+              "fallback": 0
+            },
+            "sibling": {
+              "lossMs": 32.863,
+              "covered": 54,
+              "coverage": 1,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 4.9852,
+              "covered": 47,
+              "coverage": 0.8704,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 59.2815,
+              "covered": 49,
+              "coverage": 0.9074,
+              "fallback": 0
+            }
+          },
+          "combined": {
+            "n": 108,
+            "localMac": {
+              "lossMs": 117.3685,
+              "covered": 18,
+              "coverage": 0.1667,
+              "fallback": 0
+            },
+            "sibling": {
+              "lossMs": 58.187,
+              "covered": 54,
+              "coverage": 0.5,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 7.15,
+              "covered": 100,
+              "coverage": 0.9259,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 68.9519,
+              "covered": 100,
+              "coverage": 0.9259,
+              "fallback": 0
+            }
+          }
+        },
+        "ubuntu": {
+          "arch": "x86_64",
+          "a": {
+            "n": 54,
+            "localMac": {
+              "lossMs": 25.8074,
+              "covered": 19,
+              "coverage": 0.3519,
+              "fallback": 0
+            },
+            "sibling": {
+              "lossMs": 28.637,
+              "covered": 0,
+              "coverage": 0,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 6.2407,
+              "covered": 53,
+              "coverage": 0.9815,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 37.7111,
+              "covered": 45,
+              "coverage": 0.8333,
+              "fallback": 0
+            }
+          },
+          "b": {
+            "n": 54,
+            "localMac": {
+              "lossMs": 17.2963,
+              "covered": 36,
+              "coverage": 0.6667,
+              "fallback": 0
+            },
+            "sibling": {
+              "lossMs": 16.4333,
+              "covered": 54,
+              "coverage": 1,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 5.6815,
+              "covered": 46,
+              "coverage": 0.8519,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 32.3148,
+              "covered": 46,
+              "coverage": 0.8519,
+              "fallback": 0
+            }
+          },
+          "combined": {
+            "n": 108,
+            "localMac": {
+              "lossMs": 21.5519,
+              "covered": 55,
+              "coverage": 0.5093,
+              "fallback": 0
+            },
+            "sibling": {
+              "lossMs": 22.5352,
+              "covered": 54,
+              "coverage": 0.5,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 5.9611,
+              "covered": 99,
+              "coverage": 0.9167,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 35.013,
+              "covered": 91,
+              "coverage": 0.8426,
+              "fallback": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "elapsed": 200,
+      "all": {
+        "n": 294,
+        "localMac": {
+          "lossMs": 71.3014,
+          "covered": 76,
+          "coverage": 0.2585,
+          "fallback": 78
+        },
+        "sibling": {
+          "lossMs": 43.0061,
+          "covered": 154,
+          "coverage": 0.5238,
+          "fallback": 29
+        },
+        "destination": {
+          "lossMs": 10.6707,
+          "covered": 260,
+          "coverage": 0.8844,
+          "fallback": 13
+        },
+        "pooled": {
+          "lossMs": 53.6721,
+          "covered": 253,
+          "coverage": 0.8605,
+          "fallback": 0
+        }
+      },
+      "byOS": {
+        "macos": {
+          "arch": "arm64",
+          "a": {
+            "n": 53,
+            "localMac": {
+              "lossMs": 121.3585,
+              "covered": 0,
+              "coverage": 0,
+              "fallback": 17
+            },
+            "sibling": {
+              "lossMs": 48.8415,
+              "covered": 15,
+              "coverage": 0.283,
+              "fallback": 17
+            },
+            "destination": {
+              "lossMs": 22.2906,
+              "covered": 44,
+              "coverage": 0.8302,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 68.7585,
+              "covered": 44,
+              "coverage": 0.8302,
+              "fallback": 0
+            }
+          },
+          "b": {
+            "n": 49,
+            "localMac": {
+              "lossMs": 49.3224,
+              "covered": 3,
+              "coverage": 0.0612,
+              "fallback": 13
+            },
+            "sibling": {
+              "lossMs": 36.6735,
+              "covered": 49,
+              "coverage": 1,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 13.7184,
+              "covered": 39,
+              "coverage": 0.7959,
+              "fallback": 13
+            },
+            "pooled": {
+              "lossMs": 44.1061,
+              "covered": 41,
+              "coverage": 0.8367,
+              "fallback": 0
+            }
+          },
+          "combined": {
+            "n": 102,
+            "localMac": {
+              "lossMs": 86.7529,
+              "covered": 3,
+              "coverage": 0.0294,
+              "fallback": 30
+            },
+            "sibling": {
+              "lossMs": 42.9961,
+              "covered": 64,
+              "coverage": 0.6275,
+              "fallback": 17
+            },
+            "destination": {
+              "lossMs": 18.1725,
+              "covered": 83,
+              "coverage": 0.8137,
+              "fallback": 13
+            },
+            "pooled": {
+              "lossMs": 56.9157,
+              "covered": 85,
+              "coverage": 0.8333,
+              "fallback": 0
+            }
+          }
+        },
+        "windows": {
+          "arch": "AMD64",
+          "a": {
+            "n": 54,
+            "localMac": {
+              "lossMs": 142.7111,
+              "covered": 0,
+              "coverage": 0,
+              "fallback": 18
+            },
+            "sibling": {
+              "lossMs": 83.5111,
+              "covered": 0,
+              "coverage": 0,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 9.3148,
+              "covered": 53,
+              "coverage": 0.9815,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 78.6222,
+              "covered": 51,
+              "coverage": 0.9444,
+              "fallback": 0
+            }
+          },
+          "b": {
+            "n": 54,
+            "localMac": {
+              "lossMs": 61.0926,
+              "covered": 18,
+              "coverage": 0.3333,
+              "fallback": 18
+            },
+            "sibling": {
+              "lossMs": 32.863,
+              "covered": 54,
+              "coverage": 1,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 4.9852,
+              "covered": 47,
+              "coverage": 0.8704,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 59.2815,
+              "covered": 49,
+              "coverage": 0.9074,
+              "fallback": 0
+            }
+          },
+          "combined": {
+            "n": 108,
+            "localMac": {
+              "lossMs": 101.9019,
+              "covered": 18,
+              "coverage": 0.1667,
+              "fallback": 36
+            },
+            "sibling": {
+              "lossMs": 58.187,
+              "covered": 54,
+              "coverage": 0.5,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 7.15,
+              "covered": 100,
+              "coverage": 0.9259,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 68.9519,
+              "covered": 100,
+              "coverage": 0.9259,
+              "fallback": 0
+            }
+          }
+        },
+        "ubuntu": {
+          "arch": "x86_64",
+          "a": {
+            "n": 48,
+            "localMac": {
+              "lossMs": 12.15,
+              "covered": 19,
+              "coverage": 0.3958,
+              "fallback": 12
+            },
+            "sibling": {
+              "lossMs": 27.9333,
+              "covered": 0,
+              "coverage": 0,
+              "fallback": 12
+            },
+            "destination": {
+              "lossMs": 5.8667,
+              "covered": 47,
+              "coverage": 0.9792,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 34.7458,
+              "covered": 39,
+              "coverage": 0.8125,
+              "fallback": 0
+            }
+          },
+          "b": {
+            "n": 36,
+            "localMac": {
+              "lossMs": 14.5889,
+              "covered": 36,
+              "coverage": 1,
+              "fallback": 0
+            },
+            "sibling": {
+              "lossMs": 17.5889,
+              "covered": 36,
+              "coverage": 1,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 6.3833,
+              "covered": 30,
+              "coverage": 0.8333,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 23.8778,
+              "covered": 29,
+              "coverage": 0.8056,
+              "fallback": 0
+            }
+          },
+          "combined": {
+            "n": 84,
+            "localMac": {
+              "lossMs": 13.1952,
+              "covered": 55,
+              "coverage": 0.6548,
+              "fallback": 12
+            },
+            "sibling": {
+              "lossMs": 23.5,
+              "covered": 36,
+              "coverage": 0.4286,
+              "fallback": 12
+            },
+            "destination": {
+              "lossMs": 6.0881,
+              "covered": 77,
+              "coverage": 0.9167,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 30.0881,
+              "covered": 68,
+              "coverage": 0.8095,
+              "fallback": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "elapsed": 400,
+      "all": {
+        "n": 118,
+        "localMac": {
+          "lossMs": 126.1492,
+          "covered": 16,
+          "coverage": 0.1356,
+          "fallback": 13
+        },
+        "sibling": {
+          "lossMs": 66.7898,
+          "covered": 59,
+          "coverage": 0.5,
+          "fallback": 13
+        },
+        "destination": {
+          "lossMs": 15.339,
+          "covered": 102,
+          "coverage": 0.8644,
+          "fallback": 13
+        },
+        "pooled": {
+          "lossMs": 21.7017,
+          "covered": 106,
+          "coverage": 0.8983,
+          "fallback": 0
+        }
+      },
+      "byOS": {
+        "macos": {
+          "arch": "arm64",
+          "a": {
+            "n": 29,
+            "localMac": {
+              "lossMs": 150.1793,
+              "covered": 0,
+              "coverage": 0,
+              "fallback": 11
+            },
+            "sibling": {
+              "lossMs": 60.531,
+              "covered": 6,
+              "coverage": 0.2069,
+              "fallback": 11
+            },
+            "destination": {
+              "lossMs": 26.7724,
+              "covered": 23,
+              "coverage": 0.7931,
+              "fallback": 11
+            },
+            "pooled": {
+              "lossMs": 49.3862,
+              "covered": 25,
+              "coverage": 0.8621,
+              "fallback": 0
+            }
+          },
+          "b": {
+            "n": 20,
+            "localMac": {
+              "lossMs": 79.28,
+              "covered": 0,
+              "coverage": 0,
+              "fallback": 2
+            },
+            "sibling": {
+              "lossMs": 56.4,
+              "covered": 20,
+              "coverage": 1,
+              "fallback": 2
+            },
+            "destination": {
+              "lossMs": 18.09,
+              "covered": 17,
+              "coverage": 0.85,
+              "fallback": 2
+            },
+            "pooled": {
+              "lossMs": 22.84,
+              "covered": 19,
+              "coverage": 0.95,
+              "fallback": 0
+            }
+          },
+          "combined": {
+            "n": 49,
+            "localMac": {
+              "lossMs": 121.2408,
+              "covered": 0,
+              "coverage": 0,
+              "fallback": 13
+            },
+            "sibling": {
+              "lossMs": 58.8449,
+              "covered": 26,
+              "coverage": 0.5306,
+              "fallback": 13
+            },
+            "destination": {
+              "lossMs": 23.2286,
+              "covered": 40,
+              "coverage": 0.8163,
+              "fallback": 13
+            },
+            "pooled": {
+              "lossMs": 38.551,
+              "covered": 44,
+              "coverage": 0.898,
+              "fallback": 0
+            }
+          }
+        },
+        "windows": {
+          "arch": "AMD64",
+          "a": {
+            "n": 18,
+            "localMac": {
+              "lossMs": 320.3556,
+              "covered": 0,
+              "coverage": 0,
+              "fallback": 0
+            },
+            "sibling": {
+              "lossMs": 159.5556,
+              "covered": 0,
+              "coverage": 0,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 14.2889,
+              "covered": 17,
+              "coverage": 0.9444,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 14.2889,
+              "covered": 17,
+              "coverage": 0.9444,
+              "fallback": 0
+            }
+          },
+          "b": {
+            "n": 18,
+            "localMac": {
+              "lossMs": 150.8889,
+              "covered": 0,
+              "coverage": 0,
+              "fallback": 0
+            },
+            "sibling": {
+              "lossMs": 55.8778,
+              "covered": 18,
+              "coverage": 1,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 8.3667,
+              "covered": 14,
+              "coverage": 0.7778,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 8.3667,
+              "covered": 14,
+              "coverage": 0.7778,
+              "fallback": 0
+            }
+          },
+          "combined": {
+            "n": 36,
+            "localMac": {
+              "lossMs": 235.6222,
+              "covered": 0,
+              "coverage": 0,
+              "fallback": 0
+            },
+            "sibling": {
+              "lossMs": 107.7167,
+              "covered": 18,
+              "coverage": 0.5,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 11.3278,
+              "covered": 31,
+              "coverage": 0.8611,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 11.3278,
+              "covered": 31,
+              "coverage": 0.8611,
+              "fallback": 0
+            }
+          }
+        },
+        "ubuntu": {
+          "arch": "x86_64",
+          "a": {
+            "n": 18,
+            "localMac": {
+              "lossMs": 15.4667,
+              "covered": 1,
+              "coverage": 0.0556,
+              "fallback": 0
+            },
+            "sibling": {
+              "lossMs": 42.6667,
+              "covered": 0,
+              "coverage": 0,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 8.3333,
+              "covered": 17,
+              "coverage": 0.9444,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 8.3333,
+              "covered": 17,
+              "coverage": 0.9444,
+              "fallback": 0
+            }
+          },
+          "b": {
+            "n": 15,
+            "localMac": {
+              "lossMs": 12.2667,
+              "covered": 15,
+              "coverage": 1,
+              "fallback": 0
+            },
+            "sibling": {
+              "lossMs": 23.4667,
+              "covered": 15,
+              "coverage": 1,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 7.6,
+              "covered": 14,
+              "coverage": 0.9333,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 7.6,
+              "covered": 14,
+              "coverage": 0.9333,
+              "fallback": 0
+            }
+          },
+          "combined": {
+            "n": 33,
+            "localMac": {
+              "lossMs": 14.0121,
+              "covered": 16,
+              "coverage": 0.4848,
+              "fallback": 0
+            },
+            "sibling": {
+              "lossMs": 33.9394,
+              "covered": 15,
+              "coverage": 0.4545,
+              "fallback": 0
+            },
+            "destination": {
+              "lossMs": 8,
+              "covered": 31,
+              "coverage": 0.9394,
+              "fallback": 0
+            },
+            "pooled": {
+              "lossMs": 8,
+              "covered": 31,
+              "coverage": 0.9394,
+              "fallback": 0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "sha256": {
+    "../platform.json": "09d158363081566558d719bcb51991854ffbb960b8c665327fe06f259a7c9e21",
+    "../desktop.csv": "e73c807c31bbbe7330bca9ca975ac7f7d32e066baac1d0cef74da613ac8af4d0",
+    "clock-macos-latest-a/platform.json": "ba333365f396963405c69e9db450d286207e9b14ee2b02352b6c68ec7f1bceca",
+    "clock-macos-latest-a/desktop.csv": "1e4437e1c451fca49683a90f11baef1fcefde5555d658bc00fef214903145968",
+    "clock-macos-latest-b/platform.json": "ba333365f396963405c69e9db450d286207e9b14ee2b02352b6c68ec7f1bceca",
+    "clock-macos-latest-b/desktop.csv": "a4241f155bb6bdaa210f0fc83b5c38fdde16f0da92e088203d3de56cfbe28f92",
+    "clock-windows-latest-a/platform.json": "847de9aab22ff04eac9af8a912af393fb935e5d4c1ecb6c8839f3372085d4576",
+    "clock-windows-latest-a/desktop.csv": "c41b5e63e68e3052795e263fad270acd20db5d184124cafbe367875ed6c44c21",
+    "clock-windows-latest-b/platform.json": "847de9aab22ff04eac9af8a912af393fb935e5d4c1ecb6c8839f3372085d4576",
+    "clock-windows-latest-b/desktop.csv": "fee3fa19cdc59ff0a78c22288579dd550de9aecc890a36228b59067ada41fe04",
+    "clock-ubuntu-latest-a/platform.json": "5dcdc4fb238d98691a720fde5682744bede1e654c11de6be7a619ab24942ae8f",
+    "clock-ubuntu-latest-a/desktop.csv": "040569b49c5e1e312c4900d0e0d0e18b740e00880543c609350cd2430e110707",
+    "clock-ubuntu-latest-b/platform.json": "5dcdc4fb238d98691a720fde5682744bede1e654c11de6be7a619ab24942ae8f",
+    "clock-ubuntu-latest-b/desktop.csv": "593fbefa11574db706c8e61d15fa1bf986d3e50dbb6971977391317b0bdfd506"
+  }
+}
