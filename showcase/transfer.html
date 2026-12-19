@@ -40,6 +40,20 @@
 <nav class="links" aria-label="Evidence"><a href="transfer.json" download="side-results.json">Download results ↓</a>
 <a href="https://github.com/limingrui679-design/Sidekin/tree/main/transfer">Reproduce this study ↗</a><a href="https://github.com/rust-lang/rustlings/actions/workflows/rust.yml">Rustlings actions ↗</a><a href="stress.html">Previous study →</a></nav>
 <details><summary>How the comparison works</summary><ol><li>Match 100 successful Rustlings attempts on Ubuntu, Windows and macOS. Replay start, finish and query events in time order. Evaluate September 2026 onward. Each job starts its own clock.</li><li>Rotate three commands through all six orders on one Apple silicon Mac. Warm up on 20 blocks, then test 40. Compare unconditional, pooled survival and group-specific estimates. Fall back to pooled, then unconditional if needed.</li><li>Score all jobs still active. Coverage counts upper bounds that held. Quantile loss charges four times as much for late completion as for an equally early finish. On the original CLI archive, fall back to pooled estimates for the 11 cases without delayed correction.</li></ol></details>
+<section id="interaction" class="card" aria-labelledby="movement-title" style="margin-top:24px">
+<p class="kicker">Mouse and touchscreen · 47 people · 11,293 held-out movements</p>
+<h2 id="movement-title">Which past movements should a timer use?</h2>
+<p>Use the same device and task when enough history exists. At 400 ms, all 47 participants had lower average loss using their own same-device history. A simple local countdown came within 0.06 ms of the conditional estimate.</p>
+<table><caption>Remaining time · participant-weighted P80 loss in ms · lower is better</caption>
+<thead><tr><th scope="col">Elapsed</th><th scope="col">Comparable</th><th scope="col">Same device</th><th scope="col">Other device</th><th scope="col">Local countdown</th></tr></thead>
+<tbody>
+<tr><th scope="row">Start</th><td data-name="Comparable">11,293</td><td data-name="Same device">152.18</td><td data-name="Other device">242.14</td><td data-name="Local countdown">152.18</td></tr>
+<tr><th scope="row">400 ms</th><td data-name="Comparable">10,667</td><td data-name="Same device">153.94</td><td data-name="Other device">244.59</td><td data-name="Local countdown">153.99</td></tr>
+<tr><th scope="row">600 ms</th><td data-name="Comparable">7,967</td><td data-name="Same device">166.81</td><td data-name="Other device">252.47</td><td data-name="Local countdown">167.87</td></tr>
+</tbody></table>
+<p>At 400 ms, 10,763 movements were still in progress. Every method issued an estimate for 10,667 of them. Matching movement distance and target width preserved the benefit. These public trials measure movement duration, separate from user perceptions of waiting in Sidekin.</p>
+<p class="hint"><a href="https://github.com/limingrui679-design/Sidekin/tree/main/transfer/interaction">See the paired comparison, coverage and source data ↗</a></p>
+</section>
 <section id="machines" class="card" aria-labelledby="machine-title" style="margin-top:24px">
 <p class="kicker">Six hosted jobs · 540 command runs · 324 held out</p>
 <h2 id="machine-title">Should a new machine inherit the old timer?</h2>
