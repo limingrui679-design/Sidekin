@@ -20,6 +20,10 @@ At 100 ms, timing each command on its current runner cut 80th-percentile loss fr
 
 After 15 seconds, separating test jobs by platform reduces the 80th-percentile loss from 7.10 to 4.62 seconds. Both estimates cover 64 of 81 remaining runtimes. [Methods and results](transfer/README.md)
 
+**[Can you reuse a timer after a software update? ↗](https://limingrui679-design.github.io/Sidekin/transfer.html#hardware)** · 102 workloads · 4 benchmark hosts · 5,712 held-out worker timings
+
+On independent Faster CPython traces, using the previous build on the same host beat pooling other hosts. Timing the new build locally reduced P80 loss further, from 25.85 to 15.58 ms at 400 ms. [Reproduce the hardware comparison](transfer/hardware/)
+
 ## How well do the time estimates transfer?
 
 With 220 earlier GitHub CLI workflow runs as history, the desktop estimator replayed **55 November runs** in timestamp order. At seven minutes it issued 35 forecasts, with 70.0 seconds mean absolute error against 66.5 for the historical-median baseline. At ten minutes only four attempts remained; errors were 94.5 and 112.5 seconds. The live view shows how many estimates could be issued at each age. [Replay the later workflow month](https://limingrui679-design.github.io/Sidekin/#follow-up) · [Timing protocol and source](docs/TASK_TIMING.md#november-follow-up)

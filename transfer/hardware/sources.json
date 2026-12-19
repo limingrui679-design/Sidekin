@@ -1,0 +1,90 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/faster-cpython/benchmarking-public/4f8f80bf1d1905412375263501921b977c225001/results/bm-20250816-3.15.0a0-3663b2a/bm-20250816-arminc-aarch64-python-3663b2ad54c9e15775a6-3.15.0a0-3663b2a.json",
+    "sha256": "7cdd4331415cbd0aa0d88277a7ed0fd847a1ac318d48b6b693571f148277fd99",
+    "day": "20250816",
+    "runner": "arminc-aarch64",
+    "commit": "3663b2a",
+    "file": "20250816-arminc-aarch64.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/faster-cpython/benchmarking-public/4f8f80bf1d1905412375263501921b977c225001/results/bm-20250816-3.15.0a0-3663b2a/bm-20250816-darwin-arm64-python-3663b2ad54c9e15775a6-3.15.0a0-3663b2a.json",
+    "sha256": "c69eeb66b39a9cf4930df7cf6779de1d63e02d5658e549f6cf0f722c3471e3fd",
+    "day": "20250816",
+    "runner": "darwin-arm64",
+    "commit": "3663b2a",
+    "file": "20250816-darwin-arm64.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/faster-cpython/benchmarking-public/4f8f80bf1d1905412375263501921b977c225001/results/bm-20250816-3.15.0a0-3663b2a/bm-20250816-pythonperf1-amd64-python-3663b2ad54c9e15775a6-3.15.0a0-3663b2a.json",
+    "sha256": "50687161e786d312f3b563ba0d9dfc5072d7dd624c412e974a405e3d1dfeffcd",
+    "day": "20250816",
+    "runner": "pythonperf1-amd64",
+    "commit": "3663b2a",
+    "file": "20250816-pythonperf1-amd64.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/faster-cpython/benchmarking-public/4f8f80bf1d1905412375263501921b977c225001/results/bm-20250816-3.15.0a0-3663b2a/bm-20250816-pythonperf2-x86_64-python-3663b2ad54c9e15775a6-3.15.0a0-3663b2a.json",
+    "sha256": "d539783a5520a691266fb3356b9b7b9724998e761756cd53e671c84c399b6f3d",
+    "day": "20250816",
+    "runner": "pythonperf2-x86_64",
+    "commit": "3663b2a",
+    "file": "20250816-pythonperf2-x86_64.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/faster-cpython/benchmarking-public/4f8f80bf1d1905412375263501921b977c225001/results/bm-20250823-3.15.0a0-6fcac09/bm-20250823-arminc-aarch64-python-6fcac09401e336b25833-3.15.0a0-6fcac09.json",
+    "sha256": "7c9ed1ca94c847aa8d319f24e12dcff76b5cb80106ba19c8d49947dc0213652b",
+    "day": "20250823",
+    "runner": "arminc-aarch64",
+    "commit": "6fcac09",
+    "file": "20250823-arminc-aarch64.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/faster-cpython/benchmarking-public/4f8f80bf1d1905412375263501921b977c225001/results/bm-20250823-3.15.0a0-6fcac09/bm-20250823-darwin-arm64-python-6fcac09401e336b25833-3.15.0a0-6fcac09.json",
+    "sha256": "e8fa454ae5f4c62252d096b0e66ecf6218087769959a58f3f9e6c0ff8b43c578",
+    "day": "20250823",
+    "runner": "darwin-arm64",
+    "commit": "6fcac09",
+    "file": "20250823-darwin-arm64.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/faster-cpython/benchmarking-public/4f8f80bf1d1905412375263501921b977c225001/results/bm-20250823-3.15.0a0-6fcac09/bm-20250823-pythonperf1-amd64-python-6fcac09401e336b25833-3.15.0a0-6fcac09.json",
+    "sha256": "c898838a91b4a427314270b8b507ef26d325d4dd83a01d857717c52f914b7035",
+    "day": "20250823",
+    "runner": "pythonperf1-amd64",
+    "commit": "6fcac09",
+    "file": "20250823-pythonperf1-amd64.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/faster-cpython/benchmarking-public/4f8f80bf1d1905412375263501921b977c225001/results/bm-20250823-3.15.0a0-6fcac09/bm-20250823-pythonperf2-x86_64-python-6fcac09401e336b25833-3.15.0a0-6fcac09.json",
+    "sha256": "69a3ec667d228a1b46b043f3232a6da214520d835b8658baa114b2414554c2f0",
+    "day": "20250823",
+    "runner": "pythonperf2-x86_64",
+    "commit": "6fcac09",
+    "file": "20250823-pythonperf2-x86_64.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/faster-cpython/benchmarking-public/4f8f80bf1d1905412375263501921b977c225001/results/bm-20250830-3.15.0a0-d3d94e0/bm-20250830-darwin-arm64-python-d3d94e0ed715829d9bf9-3.15.0a0-d3d94e0.json",
+    "sha256": "090bed8a48b9e6402348df52d2c4a52b4eeabdcc7c3e4a682d0074f9ef28ddcd",
+    "day": "20250830",
+    "runner": "darwin-arm64",
+    "commit": "d3d94e0",
+    "file": "20250830-darwin-arm64.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/faster-cpython/benchmarking-public/4f8f80bf1d1905412375263501921b977c225001/results/bm-20250830-3.15.0a0-d3d94e0/bm-20250830-pythonperf1-amd64-python-d3d94e0ed715829d9bf9-3.15.0a0-d3d94e0.json",
+    "sha256": "5106429926fcd4b2ae57670c1c2afba88e3fb069d5c2b91cee5fb1f1876ecdfa",
+    "day": "20250830",
+    "runner": "pythonperf1-amd64",
+    "commit": "d3d94e0",
+    "file": "20250830-pythonperf1-amd64.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/faster-cpython/benchmarking-public/4f8f80bf1d1905412375263501921b977c225001/results/bm-20250830-3.15.0a0-d3d94e0/bm-20250830-pythonperf2-x86_64-python-d3d94e0ed715829d9bf9-3.15.0a0-d3d94e0.json",
+    "sha256": "434ca432b3997fb949c1a3e77e9e23f766d52dd9ffe25a1cbcb4812bb09e0882",
+    "day": "20250830",
+    "runner": "pythonperf2-x86_64",
+    "commit": "d3d94e0",
+    "file": "20250830-pythonperf2-x86_64.json"
+  }
+]

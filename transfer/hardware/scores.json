@@ -1,0 +1,755 @@
+{
+  "sha256": "6724cf9b35ee93e23fffbee849d23c35483d25bab643945404b03db991f12f08",
+  "tasks": [
+    "2to3",
+    "async_generators",
+    "async_tree_cpu_io_mixed",
+    "async_tree_cpu_io_mixed_tg",
+    "async_tree_io",
+    "async_tree_io_tg",
+    "async_tree_memoization",
+    "async_tree_memoization_tg",
+    "async_tree_none",
+    "async_tree_none_tg",
+    "asyncio_tcp",
+    "asyncio_tcp_ssl",
+    "asyncio_websockets",
+    "bench_mp_pool",
+    "bench_thread_pool",
+    "bpe_tokeniser",
+    "chaos",
+    "comprehensions",
+    "connected_components",
+    "coroutines",
+    "coverage",
+    "create_gc_cycles",
+    "crypto_pyaes",
+    "deepcopy",
+    "deepcopy_memo",
+    "deepcopy_reduce",
+    "deltablue",
+    "django_template",
+    "docutils",
+    "dulwich_log",
+    "fannkuch",
+    "float",
+    "gc_traversal",
+    "generators",
+    "genshi_text",
+    "genshi_xml",
+    "go",
+    "hexiom",
+    "html5lib",
+    "json",
+    "json_dumps",
+    "json_loads",
+    "k_core",
+    "logging_format",
+    "logging_silent",
+    "logging_simple",
+    "mako",
+    "many_optionals",
+    "mdp",
+    "meteor_contest",
+    "nbody",
+    "nqueens",
+    "pathlib",
+    "pickle",
+    "pickle_dict",
+    "pickle_list",
+    "pickle_pure_python",
+    "pidigits",
+    "pprint_pformat",
+    "pprint_safe_repr",
+    "pycparser",
+    "pyflate",
+    "pylint",
+    "python_startup",
+    "python_startup_no_site",
+    "raytrace",
+    "regex_compile",
+    "regex_dna",
+    "regex_effbot",
+    "regex_v8",
+    "richards",
+    "richards_super",
+    "scimark_fft",
+    "scimark_lu",
+    "scimark_monte_carlo",
+    "scimark_sor",
+    "scimark_sparse_mat_mult",
+    "shortest_path",
+    "spectral_norm",
+    "sphinx",
+    "sqlglot_v2_normalize",
+    "sqlglot_v2_optimize",
+    "sqlglot_v2_parse",
+    "sqlglot_v2_transpile",
+    "sqlite_synth",
+    "subparsers",
+    "sympy_expand",
+    "sympy_integrate",
+    "sympy_str",
+    "sympy_sum",
+    "telco",
+    "thrift",
+    "tomli_loads",
+    "typing_runtime_protocols",
+    "unpack_sequence",
+    "unpickle",
+    "unpickle_list",
+    "unpickle_pure_python",
+    "xml_etree_generate",
+    "xml_etree_iterparse",
+    "xml_etree_parse",
+    "xml_etree_process"
+  ],
+  "workers": 23080,
+  "scores": [
+    {
+      "ageMs": 400,
+      "total": {
+        "n": 5712,
+        "peers": {
+          "lossMs": 188.151,
+          "covered": 4389,
+          "fallback": 0
+        },
+        "prior": {
+          "lossMs": 25.851,
+          "covered": 4137,
+          "fallback": 0
+        },
+        "fresh": {
+          "lossMs": 15.577,
+          "covered": 4525,
+          "fallback": 0
+        },
+        "gated": {
+          "lossMs": 15.669,
+          "covered": 4539,
+          "fallback": 0
+        },
+        "matchedPeers": {
+          "lossMs": 212.597,
+          "covered": 4066,
+          "fallback": 0
+        }
+      },
+      "byRevision": {
+        "20250823": {
+          "n": 3264,
+          "peers": {
+            "lossMs": 209.015,
+            "covered": 2431,
+            "fallback": 0
+          },
+          "prior": {
+            "lossMs": 32.068,
+            "covered": 2445,
+            "fallback": 0
+          },
+          "fresh": {
+            "lossMs": 20.333,
+            "covered": 2561,
+            "fallback": 0
+          },
+          "gated": {
+            "lossMs": 20.421,
+            "covered": 2561,
+            "fallback": 0
+          },
+          "matchedPeers": {
+            "lossMs": 203.126,
+            "covered": 2420,
+            "fallback": 0
+          }
+        },
+        "20250830": {
+          "n": 2448,
+          "peers": {
+            "lossMs": 160.333,
+            "covered": 1958,
+            "fallback": 0
+          },
+          "prior": {
+            "lossMs": 17.561,
+            "covered": 1692,
+            "fallback": 0
+          },
+          "fresh": {
+            "lossMs": 9.236,
+            "covered": 1964,
+            "fallback": 0
+          },
+          "gated": {
+            "lossMs": 9.332,
+            "covered": 1978,
+            "fallback": 0
+          },
+          "matchedPeers": {
+            "lossMs": 225.224,
+            "covered": 1646,
+            "fallback": 0
+          }
+        }
+      },
+      "byHost": {
+        "arminc-aarch64": {
+          "n": 816,
+          "peers": {
+            "lossMs": 364.158,
+            "covered": 483,
+            "fallback": 0
+          },
+          "prior": {
+            "lossMs": 48.276,
+            "covered": 606,
+            "fallback": 0
+          },
+          "fresh": {
+            "lossMs": 33.546,
+            "covered": 653,
+            "fallback": 0
+          },
+          "gated": {
+            "lossMs": 32.871,
+            "covered": 666,
+            "fallback": 0
+          },
+          "matchedPeers": {
+            "lossMs": 318.046,
+            "covered": 479,
+            "fallback": 0
+          }
+        },
+        "darwin-arm64": {
+          "n": 1632,
+          "peers": {
+            "lossMs": 181.086,
+            "covered": 1315,
+            "fallback": 0
+          },
+          "prior": {
+            "lossMs": 21.45,
+            "covered": 1321,
+            "fallback": 0
+          },
+          "fresh": {
+            "lossMs": 3.128,
+            "covered": 1352,
+            "fallback": 0
+          },
+          "gated": {
+            "lossMs": 3.127,
+            "covered": 1358,
+            "fallback": 0
+          },
+          "matchedPeers": {
+            "lossMs": 157.054,
+            "covered": 1283,
+            "fallback": 0
+          }
+        },
+        "pythonperf1-amd64": {
+          "n": 1632,
+          "peers": {
+            "lossMs": 190.226,
+            "covered": 1292,
+            "fallback": 0
+          },
+          "prior": {
+            "lossMs": 15.048,
+            "covered": 1020,
+            "fallback": 0
+          },
+          "fresh": {
+            "lossMs": 7.28,
+            "covered": 1231,
+            "fallback": 0
+          },
+          "gated": {
+            "lossMs": 7.865,
+            "covered": 1208,
+            "fallback": 0
+          },
+          "matchedPeers": {
+            "lossMs": 164.101,
+            "covered": 1260,
+            "fallback": 0
+          }
+        },
+        "pythonperf2-x86_64": {
+          "n": 1632,
+          "peers": {
+            "lossMs": 105.138,
+            "covered": 1299,
+            "fallback": 0
+          },
+          "prior": {
+            "lossMs": 29.841,
+            "covered": 1190,
+            "fallback": 0
+          },
+          "fresh": {
+            "lossMs": 27.338,
+            "covered": 1289,
+            "fallback": 0
+          },
+          "gated": {
+            "lossMs": 27.413,
+            "covered": 1307,
+            "fallback": 0
+          },
+          "matchedPeers": {
+            "lossMs": 263.91,
+            "covered": 1044,
+            "fallback": 0
+          }
+        }
+      },
+      "equalHostLossMs": {
+        "peers": 210.152,
+        "prior": 28.654,
+        "fresh": 17.823,
+        "gated": 17.819,
+        "matchedPeers": 225.778
+      },
+      "wins": {
+        "peers": 0,
+        "fresh": 102,
+        "tied": 0
+      }
+    },
+    {
+      "ageMs": 500,
+      "total": {
+        "n": 4982,
+        "peers": {
+          "lossMs": 208.804,
+          "covered": 3681,
+          "fallback": 32
+        },
+        "prior": {
+          "lossMs": 27.648,
+          "covered": 3554,
+          "fallback": 144
+        },
+        "fresh": {
+          "lossMs": 17.489,
+          "covered": 3902,
+          "fallback": 58
+        },
+        "gated": {
+          "lossMs": 17.592,
+          "covered": 3920,
+          "fallback": 48
+        },
+        "matchedPeers": {
+          "lossMs": 236.891,
+          "covered": 3346,
+          "fallback": 48
+        }
+      },
+      "byRevision": {
+        "20250823": {
+          "n": 2808,
+          "peers": {
+            "lossMs": 235.251,
+            "covered": 1990,
+            "fallback": 16
+          },
+          "prior": {
+            "lossMs": 35.237,
+            "covered": 2054,
+            "fallback": 80
+          },
+          "fresh": {
+            "lossMs": 23.258,
+            "covered": 2177,
+            "fallback": 39
+          },
+          "gated": {
+            "lossMs": 23.34,
+            "covered": 2176,
+            "fallback": 29
+          },
+          "matchedPeers": {
+            "lossMs": 228.479,
+            "covered": 1974,
+            "fallback": 16
+          }
+        },
+        "20250830": {
+          "n": 2174,
+          "peers": {
+            "lossMs": 174.645,
+            "covered": 1691,
+            "fallback": 16
+          },
+          "prior": {
+            "lossMs": 17.845,
+            "covered": 1500,
+            "fallback": 64
+          },
+          "fresh": {
+            "lossMs": 10.039,
+            "covered": 1725,
+            "fallback": 19
+          },
+          "gated": {
+            "lossMs": 10.168,
+            "covered": 1744,
+            "fallback": 19
+          },
+          "matchedPeers": {
+            "lossMs": 247.756,
+            "covered": 1372,
+            "fallback": 32
+          }
+        }
+      },
+      "byHost": {
+        "arminc-aarch64": {
+          "n": 643,
+          "peers": {
+            "lossMs": 450.07,
+            "covered": 313,
+            "fallback": 0
+          },
+          "prior": {
+            "lossMs": 60.439,
+            "covered": 467,
+            "fallback": 10
+          },
+          "fresh": {
+            "lossMs": 42.058,
+            "covered": 495,
+            "fallback": 19
+          },
+          "gated": {
+            "lossMs": 41.159,
+            "covered": 509,
+            "fallback": 14
+          },
+          "matchedPeers": {
+            "lossMs": 390.762,
+            "covered": 307,
+            "fallback": 0
+          }
+        },
+        "darwin-arm64": {
+          "n": 1501,
+          "peers": {
+            "lossMs": 192.13,
+            "covered": 1199,
+            "fallback": 0
+          },
+          "prior": {
+            "lossMs": 21.104,
+            "covered": 1216,
+            "fallback": 56
+          },
+          "fresh": {
+            "lossMs": 3.325,
+            "covered": 1246,
+            "fallback": 0
+          },
+          "gated": {
+            "lossMs": 3.322,
+            "covered": 1254,
+            "fallback": 0
+          },
+          "matchedPeers": {
+            "lossMs": 166.129,
+            "covered": 1156,
+            "fallback": 0
+          }
+        },
+        "pythonperf1-amd64": {
+          "n": 1478,
+          "peers": {
+            "lossMs": 204.018,
+            "covered": 1141,
+            "fallback": 32
+          },
+          "prior": {
+            "lossMs": 15.073,
+            "covered": 898,
+            "fallback": 44
+          },
+          "fresh": {
+            "lossMs": 7.734,
+            "covered": 1101,
+            "fallback": 14
+          },
+          "gated": {
+            "lossMs": 8.358,
+            "covered": 1077,
+            "fallback": 14
+          },
+          "matchedPeers": {
+            "lossMs": 175.421,
+            "covered": 1109,
+            "fallback": 32
+          }
+        },
+        "pythonperf2-x86_64": {
+          "n": 1360,
+          "peers": {
+            "lossMs": 118.34,
+            "covered": 1028,
+            "fallback": 0
+          },
+          "prior": {
+            "lossMs": 33.032,
+            "covered": 973,
+            "fallback": 34
+          },
+          "fresh": {
+            "lossMs": 32.109,
+            "covered": 1060,
+            "fallback": 25
+          },
+          "gated": {
+            "lossMs": 32.235,
+            "covered": 1080,
+            "fallback": 20
+          },
+          "matchedPeers": {
+            "lossMs": 309.044,
+            "covered": 774,
+            "fallback": 16
+          }
+        }
+      },
+      "equalHostLossMs": {
+        "peers": 241.14,
+        "prior": 32.412,
+        "fresh": 21.306,
+        "gated": 21.268,
+        "matchedPeers": 260.339
+      },
+      "wins": {
+        "peers": 1,
+        "fresh": 101,
+        "tied": 0
+      }
+    },
+    {
+      "ageMs": 1000,
+      "total": {
+        "n": 1703,
+        "peers": {
+          "lossMs": 444.338,
+          "covered": 1333,
+          "fallback": 16
+        },
+        "prior": {
+          "lossMs": 56.252,
+          "covered": 1250,
+          "fallback": 4
+        },
+        "fresh": {
+          "lossMs": 44.276,
+          "covered": 1342,
+          "fallback": 4
+        },
+        "gated": {
+          "lossMs": 44.419,
+          "covered": 1351,
+          "fallback": 4
+        },
+        "matchedPeers": {
+          "lossMs": 503.617,
+          "covered": 1104,
+          "fallback": 80
+        }
+      },
+      "byRevision": {
+        "20250823": {
+          "n": 992,
+          "peers": {
+            "lossMs": 509.922,
+            "covered": 694,
+            "fallback": 8
+          },
+          "prior": {
+            "lossMs": 69.384,
+            "covered": 771,
+            "fallback": 1
+          },
+          "fresh": {
+            "lossMs": 58.444,
+            "covered": 783,
+            "fallback": 1
+          },
+          "gated": {
+            "lossMs": 58.529,
+            "covered": 784,
+            "fallback": 1
+          },
+          "matchedPeers": {
+            "lossMs": 446.002,
+            "covered": 689,
+            "fallback": 8
+          }
+        },
+        "20250830": {
+          "n": 711,
+          "peers": {
+            "lossMs": 352.834,
+            "covered": 639,
+            "fallback": 8
+          },
+          "prior": {
+            "lossMs": 37.929,
+            "covered": 479,
+            "fallback": 3
+          },
+          "fresh": {
+            "lossMs": 24.508,
+            "covered": 559,
+            "fallback": 3
+          },
+          "gated": {
+            "lossMs": 24.732,
+            "covered": 567,
+            "fallback": 3
+          },
+          "matchedPeers": {
+            "lossMs": 584.002,
+            "covered": 415,
+            "fallback": 72
+          }
+        }
+      },
+      "byHost": {
+        "arminc-aarch64": {
+          "n": 281,
+          "peers": {
+            "lossMs": 908.353,
+            "covered": 47,
+            "fallback": 0
+          },
+          "prior": {
+            "lossMs": 127.088,
+            "covered": 223,
+            "fallback": 1
+          },
+          "fresh": {
+            "lossMs": 86.085,
+            "covered": 220,
+            "fallback": 1
+          },
+          "gated": {
+            "lossMs": 84.026,
+            "covered": 227,
+            "fallback": 1
+          },
+          "matchedPeers": {
+            "lossMs": 648.778,
+            "covered": 50,
+            "fallback": 0
+          }
+        },
+        "darwin-arm64": {
+          "n": 427,
+          "peers": {
+            "lossMs": 416.057,
+            "covered": 411,
+            "fallback": 0
+          },
+          "prior": {
+            "lossMs": 25.017,
+            "covered": 344,
+            "fallback": 0
+          },
+          "fresh": {
+            "lossMs": 8.763,
+            "covered": 335,
+            "fallback": 0
+          },
+          "gated": {
+            "lossMs": 8.657,
+            "covered": 340,
+            "fallback": 0
+          },
+          "matchedPeers": {
+            "lossMs": 347.536,
+            "covered": 403,
+            "fallback": 0
+          }
+        },
+        "pythonperf1-amd64": {
+          "n": 419,
+          "peers": {
+            "lossMs": 442.747,
+            "covered": 379,
+            "fallback": 16
+          },
+          "prior": {
+            "lossMs": 31.111,
+            "covered": 247,
+            "fallback": 3
+          },
+          "fresh": {
+            "lossMs": 16.722,
+            "covered": 309,
+            "fallback": 3
+          },
+          "gated": {
+            "lossMs": 18.344,
+            "covered": 302,
+            "fallback": 3
+          },
+          "matchedPeers": {
+            "lossMs": 369.396,
+            "covered": 371,
+            "fallback": 16
+          }
+        },
+        "pythonperf2-x86_64": {
+          "n": 576,
+          "peers": {
+            "lossMs": 240.093,
+            "covered": 496,
+            "fallback": 0
+          },
+          "prior": {
+            "lossMs": 63.137,
+            "covered": 436,
+            "fallback": 0
+          },
+          "fresh": {
+            "lossMs": 70.25,
+            "covered": 478,
+            "fallback": 0
+          },
+          "gated": {
+            "lossMs": 70.575,
+            "covered": 482,
+            "fallback": 0
+          },
+          "matchedPeers": {
+            "lossMs": 646.142,
+            "covered": 280,
+            "fallback": 64
+          }
+        }
+      },
+      "equalHostLossMs": {
+        "peers": 501.813,
+        "prior": 61.588,
+        "fresh": 45.455,
+        "gated": 45.4,
+        "matchedPeers": 502.963
+      },
+      "wins": {
+        "peers": 0,
+        "fresh": 37,
+        "tied": 0
+      }
+    }
+  ]
+}

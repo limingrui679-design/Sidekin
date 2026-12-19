@@ -61,5 +61,27 @@
 <aside><b>Coverage</b> The current runner’s command-specific bounds held for 288 of 324 calls (88.9%). A peer on the same OS covered 178 (54.9%). At 400 ms only 118 calls remained, and the advantage over pooling disappeared on Windows and Ubuntu.</aside>
 <p class="hint"><a href="https://github.com/limingrui679-design/Sidekin/tree/main/transfer/runners">Raw timings and protocol ↗</a> · <a href="https://github.com/limingrui679-design/Sidekin/actions/runs/50466140167">View all six jobs ↗</a></p>
 </section>
+<section id="hardware" class="card" aria-labelledby="hardware-title" style="margin-top:24px">
+<p class="kicker">Faster CPython · 102 workloads · four hosts · two forward tests</p>
+<h2 id="hardware-title">Can you reuse a timer after a software update?</h2>
+<p class="hint">The previous build on the same machine was a better starting point than three other machines. After 12 runs on the new build, local timing improved on all four hosts.</p>
+<div class="split">
+<figure><figcaption>P80 loss at 400 ms · lower is better (ms)</figcaption>
+<div class="line"><span>Other hosts, prior build</span><div class="track"><i style="width:94.08%"></i></div><b>188.15</b></div>
+<div class="line"><span>Local, prior build</span><div class="track"><i style="width:12.93%"></i></div><b>25.85</b></div>
+<div class="line"><span>Local, new build</span><div class="track"><i style="width:7.79%"></i></div><b>15.58</b></div>
+<div class="line"><span>Choose on four runs</span><div class="track"><i style="width:7.83%"></i></div><b>15.67</b></div>
+</figure>
+<table><caption>Local loss by host (ms)</caption>
+<thead><tr><th scope="col">Host</th><th scope="col">Test runs</th><th scope="col">Prior build</th><th scope="col">New build</th></tr></thead>
+<tbody>
+<tr><th scope="row">Linux ARM64</th><td data-name="Test runs">816</td><td data-name="Prior build">48.28</td><td data-name="New build">33.55</td></tr>
+<tr><th scope="row">Linux x86-64</th><td data-name="Test runs">1,632</td><td data-name="Prior build">29.84</td><td data-name="New build">27.34</td></tr>
+<tr><th scope="row">macOS ARM64</th><td data-name="Test runs">1,632</td><td data-name="Prior build">21.45</td><td data-name="New build">3.13</td></tr>
+<tr><th scope="row">Windows x64</th><td data-name="Test runs">1,632</td><td data-name="Prior build">15.05</td><td data-name="New build">7.28</td></tr>
+</tbody></table></div>
+<aside><b>Would a more complex rule help?</b> Choosing between old and new clocks on four validation runs covered 14 more workers than simply using the new clock (4,539 vs 4,525 of 5,712) but slightly increased loss. These are benchmark worker timings, not user interactions.</aside>
+<p class="hint"><a href="https://github.com/limingrui679-design/Sidekin/tree/main/transfer/hardware">Check the source files, holdout and replay ↗</a></p>
+</section>
 </main><footer>Study data · SHA-256 7d41277052aafc <a href="https://github.com/limingrui679-design/Sidekin">GitHub repository ↗</a></footer>
 </body></html>

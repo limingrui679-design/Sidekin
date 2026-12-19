@@ -13,3 +13,4 @@ docs/readme/*.jpg filter=lfs diff=lfs merge=lfs -text
 docs/readme/*.png filter=lfs diff=lfs merge=lfs -text
 transfer/runners/**/*.json text eol=lf
 transfer/runners/**/*.csv text eol=lf
+transfer/hardware/*.json text eol=lf
