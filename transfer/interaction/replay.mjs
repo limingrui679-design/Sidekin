@@ -6,8 +6,8 @@ import {readFileSync, writeFileSync} from "node:fs";
 import {pathToFileURL} from "node:url";
 import {remainingTime} from "../../src/shared/task-timing.ts";
 
-const source = "https://raw.githubusercontent.com/leahkf/mouseandtouchinput/376fbd0640d99f1ae89d6384a42d51966e4a04f5/SummaryDataPerTrial%20N%3D735.csv";
-const sha256 = "ea337bcad696314ed87ed9c0ab69b60c385935beed1b4ba59b0d6bad7cf479bb";
+export const source = "https://raw.githubusercontent.com/leahkf/mouseandtouchinput/376fbd0640d99f1ae89d6384a42d51966e4a04f5/SummaryDataPerTrial%20N%3D735.csv";
+export const sha256 = "ea337bcad696314ed87ed9c0ab69b60c385935beed1b4ba59b0d6bad7cf479bb";
 const devices = ["DESKTOP", "TOUCH"];
 const tasks = ["Crossing", "Dragging", "Pointing", "Steering"];
 const methods = ["local", "transferred", "combined", "staticLocal", "mixedTasks"];
@@ -138,7 +138,7 @@ function scoreGroup(group, age) {
   return group.flatMap(p => devices.map((_, d) => scoreCell(p, d, age, mixed[d])));
 }
 
-function study(bytes) {
+export function study(bytes) {
   const {rows, people} = parse(bytes);
   const both = people.filter(p => tasks.every(t => devices.every(d => p[t]?.[d])));
   const groups = both.map(pairedBlocks);
@@ -158,21 +158,22 @@ function study(bytes) {
     matchedTrainingGeometryPairs: matched.flat().length, checkpoints};
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const mode = process.argv[2];
-  assert(["--write", "--check"].includes(mode), "Select --write or --check");
-  let bytes;
+export function fetchTrials() {
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
       // A new buffer per retry avoids appending a partial first response. Never log raw bytes.
-      bytes = execFileSync("curl", ["-fsSL", "--max-time", "150", source],
+      return execFileSync("curl", ["-fsSL", "--max-time", "150", source],
         {maxBuffer: 40 * 1024 * 1024});
-      break;
     } catch {
       if (attempt === 3) throw new Error("Could not retrieve the pinned public trial table");
     }
   }
-  const report = study(bytes);
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const mode = process.argv[2];
+  assert(["--write", "--check"].includes(mode), "Select --write or --check");
+  const report = study(fetchTrials());
   const file = new URL("./results.json", import.meta.url);
   if (mode === "--write") writeFileSync(file, JSON.stringify(report, null, 2) + "\n");
   else assert.deepEqual(report, JSON.parse(readFileSync(file, "utf8")));

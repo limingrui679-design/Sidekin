@@ -1,0 +1,3691 @@
+{
+  "source": "https://raw.githubusercontent.com/leahkf/mouseandtouchinput/376fbd0640d99f1ae89d6384a42d51966e4a04f5/SummaryDataPerTrial%20N%3D735.csv",
+  "sha256": "ea337bcad696314ed87ed9c0ab69b60c385935beed1b4ba59b0d6bad7cf479bb",
+  "rows": 172933,
+  "referencePool": 688,
+  "devices": [
+    "DESKTOP",
+    "TOUCH"
+  ],
+  "counts": {
+    "Crossing": [
+      367,
+      317
+    ],
+    "Dragging": [
+      365,
+      318
+    ],
+    "Pointing": [
+      367,
+      319
+    ],
+    "Steering": [
+      367,
+      320
+    ]
+  },
+  "evaluation": 47,
+  "results": [
+    {
+      "prefix": 0,
+      "age": 0,
+      "all": {
+        "active": 11293,
+        "local": null,
+        "rescued": 11293,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 8765,
+            "lossMs": 232.133
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 8765,
+            "lossMs": 232.133
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 8765,
+            "lossMs": 232.133
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 8765,
+            "lossMs": 232.133
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5675,
+        "local": null,
+        "rescued": 5675,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 4777,
+            "lossMs": 259.225
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 4777,
+            "lossMs": 259.225
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 4777,
+            "lossMs": 259.225
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 4777,
+            "lossMs": 259.225
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5618,
+        "local": null,
+        "rescued": 5618,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 3988,
+            "lossMs": 204.399
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 3988,
+            "lossMs": 204.399
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 3988,
+            "lossMs": 204.399
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 3988,
+            "lossMs": 204.399
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      }
+    },
+    {
+      "prefix": 0,
+      "age": 200,
+      "all": {
+        "active": 11286,
+        "local": null,
+        "rescued": 11286,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 8762,
+            "lossMs": 232.073
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 8762,
+            "lossMs": 232.073
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 8762,
+            "lossMs": 232.073
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 8762,
+            "lossMs": 232.073
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5673,
+        "local": null,
+        "rescued": 5673,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 4776,
+            "lossMs": 259.258
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 4776,
+            "lossMs": 259.258
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 4776,
+            "lossMs": 259.258
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 4776,
+            "lossMs": 259.258
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5613,
+        "local": null,
+        "rescued": 5613,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 3986,
+            "lossMs": 204.218
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 3986,
+            "lossMs": 204.218
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 3986,
+            "lossMs": 204.218
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 3986,
+            "lossMs": 204.218
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      }
+    },
+    {
+      "prefix": 0,
+      "age": 400,
+      "all": {
+        "active": 10763,
+        "local": null,
+        "rescued": 10763,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 8380,
+            "lossMs": 231.047
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 8380,
+            "lossMs": 231.047
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 8380,
+            "lossMs": 231.047
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 8380,
+            "lossMs": 231.047
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5545,
+        "local": null,
+        "rescued": 5545,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 4684,
+            "lossMs": 258.061
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 4684,
+            "lossMs": 258.061
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 4684,
+            "lossMs": 258.061
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 4684,
+            "lossMs": 258.061
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5218,
+        "local": null,
+        "rescued": 5218,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 3696,
+            "lossMs": 200.947
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 3696,
+            "lossMs": 200.947
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 3696,
+            "lossMs": 200.947
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 3696,
+            "lossMs": 200.947
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      }
+    },
+    {
+      "prefix": 0,
+      "age": 600,
+      "all": {
+        "active": 8887,
+        "local": null,
+        "rescued": 8887,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 6937,
+            "lossMs": 232.117
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 6937,
+            "lossMs": 232.117
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 6937,
+            "lossMs": 232.117
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 6937,
+            "lossMs": 232.117
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 4935,
+        "local": null,
+        "rescued": 4935,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 4158,
+            "lossMs": 257.505
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 4158,
+            "lossMs": 257.505
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 4158,
+            "lossMs": 257.505
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 4158,
+            "lossMs": 257.505
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 3952,
+        "local": null,
+        "rescued": 3952,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 2779,
+            "lossMs": 196.108
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 2779,
+            "lossMs": 196.108
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 2779,
+            "lossMs": 196.108
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 2779,
+            "lossMs": 196.108
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      }
+    },
+    {
+      "prefix": 4,
+      "age": 0,
+      "all": {
+        "active": 11293,
+        "local": null,
+        "rescued": 11293,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 8765,
+            "lossMs": 232.133
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 10056,
+            "lossMs": 196.142
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 35.991,
+            "intervalMs": [
+              6.984,
+              72.58
+            ],
+            "wins": 27
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 8765,
+            "lossMs": 232.133
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 10056,
+            "lossMs": 196.142
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 35.991,
+            "intervalMs": [
+              6.984,
+              72.58
+            ],
+            "wins": 27
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5675,
+        "local": null,
+        "rescued": 5675,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 4777,
+            "lossMs": 259.225
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 5136,
+            "lossMs": 234.808
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 24.417,
+            "intervalMs": [
+              -9.289,
+              62.77
+            ],
+            "wins": 30
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 4777,
+            "lossMs": 259.225
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 5136,
+            "lossMs": 234.808
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 24.417,
+            "intervalMs": [
+              -9.289,
+              62.77
+            ],
+            "wins": 30
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5618,
+        "local": null,
+        "rescued": 5618,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 3988,
+            "lossMs": 204.399
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 4920,
+            "lossMs": 156.908
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 47.49,
+            "intervalMs": [
+              12.079,
+              93.532
+            ],
+            "wins": 29
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 3988,
+            "lossMs": 204.399
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 4920,
+            "lossMs": 156.908
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 47.49,
+            "intervalMs": [
+              12.079,
+              93.532
+            ],
+            "wins": 29
+          }
+        }
+      }
+    },
+    {
+      "prefix": 4,
+      "age": 200,
+      "all": {
+        "active": 11286,
+        "local": null,
+        "rescued": 11286,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 8762,
+            "lossMs": 232.073
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 10064,
+            "lossMs": 196.043
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 36.03,
+            "intervalMs": [
+              7.213,
+              72.482
+            ],
+            "wins": 27
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 8762,
+            "lossMs": 232.073
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 10064,
+            "lossMs": 196.043
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 36.03,
+            "intervalMs": [
+              7.213,
+              72.482
+            ],
+            "wins": 27
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5673,
+        "local": null,
+        "rescued": 5673,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 4776,
+            "lossMs": 259.258
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 5144,
+            "lossMs": 234.6
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 24.658,
+            "intervalMs": [
+              -9.086,
+              62.772
+            ],
+            "wins": 30
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 4776,
+            "lossMs": 259.258
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 5144,
+            "lossMs": 234.6
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 24.658,
+            "intervalMs": [
+              -9.086,
+              62.772
+            ],
+            "wins": 30
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5613,
+        "local": null,
+        "rescued": 5613,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 3986,
+            "lossMs": 204.218
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 4920,
+            "lossMs": 156.904
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 47.314,
+            "intervalMs": [
+              11.969,
+              93.28
+            ],
+            "wins": 29
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 3986,
+            "lossMs": 204.218
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 4920,
+            "lossMs": 156.904
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 47.314,
+            "intervalMs": [
+              11.969,
+              93.28
+            ],
+            "wins": 29
+          }
+        }
+      }
+    },
+    {
+      "prefix": 4,
+      "age": 400,
+      "all": {
+        "active": 10763,
+        "local": null,
+        "rescued": 10763,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 8380,
+            "lossMs": 231.047
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 9707,
+            "lossMs": 197.483
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 33.564,
+            "intervalMs": [
+              5.694,
+              68.883
+            ],
+            "wins": 26
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 8380,
+            "lossMs": 231.047
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 9707,
+            "lossMs": 197.483
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 33.564,
+            "intervalMs": [
+              5.694,
+              68.883
+            ],
+            "wins": 26
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5545,
+        "local": null,
+        "rescued": 5545,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 4684,
+            "lossMs": 258.061
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 5079,
+            "lossMs": 233.895
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 24.166,
+            "intervalMs": [
+              -9.303,
+              61.744
+            ],
+            "wins": 30
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 4684,
+            "lossMs": 258.061
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 5079,
+            "lossMs": 233.895
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 24.166,
+            "intervalMs": [
+              -9.303,
+              61.744
+            ],
+            "wins": 30
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5218,
+        "local": null,
+        "rescued": 5218,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 3696,
+            "lossMs": 200.947
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 4628,
+            "lossMs": 158.289
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 42.659,
+            "intervalMs": [
+              8.402,
+              87.298
+            ],
+            "wins": 28
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 3696,
+            "lossMs": 200.947
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 4628,
+            "lossMs": 158.289
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 42.659,
+            "intervalMs": [
+              8.402,
+              87.298
+            ],
+            "wins": 28
+          }
+        }
+      }
+    },
+    {
+      "prefix": 4,
+      "age": 600,
+      "all": {
+        "active": 8887,
+        "local": null,
+        "rescued": 8887,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 6937,
+            "lossMs": 232.117
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 8126,
+            "lossMs": 207.124
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 24.993,
+            "intervalMs": [
+              -1.297,
+              56.932
+            ],
+            "wins": 24
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 6937,
+            "lossMs": 232.117
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 8126,
+            "lossMs": 207.124
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 24.993,
+            "intervalMs": [
+              -1.297,
+              56.932
+            ],
+            "wins": 24
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 4935,
+        "local": null,
+        "rescued": 4935,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 4158,
+            "lossMs": 257.505
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 4587,
+            "lossMs": 238.075
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 19.429,
+            "intervalMs": [
+              -12.791,
+              54.892
+            ],
+            "wins": 31
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 4158,
+            "lossMs": 257.505
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 4587,
+            "lossMs": 238.075
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 19.429,
+            "intervalMs": [
+              -12.791,
+              54.892
+            ],
+            "wins": 31
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 3952,
+        "local": null,
+        "rescued": 3952,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 2779,
+            "lossMs": 196.108
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 3539,
+            "lossMs": 165.39
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 30.717,
+            "intervalMs": [
+              0.196,
+              70.635
+            ],
+            "wins": 27
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 2779,
+            "lossMs": 196.108
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 3539,
+            "lossMs": 165.39
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 30.717,
+            "intervalMs": [
+              0.196,
+              70.635
+            ],
+            "wins": 27
+          }
+        }
+      }
+    },
+    {
+      "prefix": 7,
+      "age": 0,
+      "all": {
+        "active": 11293,
+        "local": null,
+        "rescued": 11293,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 8765,
+            "lossMs": 232.133
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 10090,
+            "lossMs": 184.424
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 47.709,
+            "intervalMs": [
+              17.223,
+              86.163
+            ],
+            "wins": 33
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 8765,
+            "lossMs": 232.133
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 10090,
+            "lossMs": 184.424
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 47.709,
+            "intervalMs": [
+              17.223,
+              86.163
+            ],
+            "wins": 33
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5675,
+        "local": null,
+        "rescued": 5675,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 4777,
+            "lossMs": 259.225
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 5120,
+            "lossMs": 221.134
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 38.092,
+            "intervalMs": [
+              7.022,
+              74.051
+            ],
+            "wins": 35
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 4777,
+            "lossMs": 259.225
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 5120,
+            "lossMs": 221.134
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 38.092,
+            "intervalMs": [
+              7.022,
+              74.051
+            ],
+            "wins": 35
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5618,
+        "local": null,
+        "rescued": 5618,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 3988,
+            "lossMs": 204.399
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 4970,
+            "lossMs": 147.283
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 57.115,
+            "intervalMs": [
+              15.823,
+              114.59
+            ],
+            "wins": 28
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 3988,
+            "lossMs": 204.399
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 4970,
+            "lossMs": 147.283
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 57.115,
+            "intervalMs": [
+              15.823,
+              114.59
+            ],
+            "wins": 28
+          }
+        }
+      }
+    },
+    {
+      "prefix": 7,
+      "age": 200,
+      "all": {
+        "active": 11286,
+        "local": null,
+        "rescued": 11286,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 8762,
+            "lossMs": 232.073
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 10100,
+            "lossMs": 184.353
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 47.72,
+            "intervalMs": [
+              17.327,
+              86.084
+            ],
+            "wins": 33
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 8762,
+            "lossMs": 232.073
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 10100,
+            "lossMs": 184.353
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 47.72,
+            "intervalMs": [
+              17.327,
+              86.084
+            ],
+            "wins": 33
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5673,
+        "local": null,
+        "rescued": 5673,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 4776,
+            "lossMs": 259.258
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 5124,
+            "lossMs": 221.033
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 38.225,
+            "intervalMs": [
+              7.257,
+              74.019
+            ],
+            "wins": 35
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 4776,
+            "lossMs": 259.258
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 5124,
+            "lossMs": 221.033
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 38.225,
+            "intervalMs": [
+              7.257,
+              74.019
+            ],
+            "wins": 35
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5613,
+        "local": null,
+        "rescued": 5613,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 3986,
+            "lossMs": 204.218
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 4976,
+            "lossMs": 147.227
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 56.991,
+            "intervalMs": [
+              15.962,
+              114.376
+            ],
+            "wins": 28
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 3986,
+            "lossMs": 204.218
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 4976,
+            "lossMs": 147.227
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 56.991,
+            "intervalMs": [
+              15.962,
+              114.376
+            ],
+            "wins": 28
+          }
+        }
+      }
+    },
+    {
+      "prefix": 7,
+      "age": 400,
+      "all": {
+        "active": 10763,
+        "local": null,
+        "rescued": 10763,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 8380,
+            "lossMs": 231.047
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 9727,
+            "lossMs": 185.979
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 45.068,
+            "intervalMs": [
+              15.304,
+              82.184
+            ],
+            "wins": 31
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 8380,
+            "lossMs": 231.047
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 9727,
+            "lossMs": 185.979
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 45.068,
+            "intervalMs": [
+              15.304,
+              82.184
+            ],
+            "wins": 31
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5545,
+        "local": null,
+        "rescued": 5545,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 4684,
+            "lossMs": 258.061
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 5056,
+            "lossMs": 220.859
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 37.202,
+            "intervalMs": [
+              6.407,
+              72.506
+            ],
+            "wins": 35
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 4684,
+            "lossMs": 258.061
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 5056,
+            "lossMs": 220.859
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 37.202,
+            "intervalMs": [
+              6.407,
+              72.506
+            ],
+            "wins": 35
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5218,
+        "local": null,
+        "rescued": 5218,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 3696,
+            "lossMs": 200.947
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 4671,
+            "lossMs": 148.72
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 52.228,
+            "intervalMs": [
+              12.224,
+              108.673
+            ],
+            "wins": 27
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 3696,
+            "lossMs": 200.947
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 4671,
+            "lossMs": 148.72
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 52.228,
+            "intervalMs": [
+              12.224,
+              108.673
+            ],
+            "wins": 27
+          }
+        }
+      }
+    },
+    {
+      "prefix": 7,
+      "age": 600,
+      "all": {
+        "active": 8887,
+        "local": null,
+        "rescued": 8887,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 6937,
+            "lossMs": 232.117
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 8129,
+            "lossMs": 195.845
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 36.272,
+            "intervalMs": [
+              8.64,
+              70.142
+            ],
+            "wins": 28
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 6937,
+            "lossMs": 232.117
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 8129,
+            "lossMs": 195.845
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 36.272,
+            "intervalMs": [
+              8.64,
+              70.142
+            ],
+            "wins": 28
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 4935,
+        "local": null,
+        "rescued": 4935,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 4158,
+            "lossMs": 257.505
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 4561,
+            "lossMs": 225.622
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 31.883,
+            "intervalMs": [
+              2.63,
+              65.132
+            ],
+            "wins": 35
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 4158,
+            "lossMs": 257.505
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 4561,
+            "lossMs": 225.622
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 31.883,
+            "intervalMs": [
+              2.63,
+              65.132
+            ],
+            "wins": 35
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 3952,
+        "local": null,
+        "rescued": 3952,
+        "fallbackOnly": {
+          "reference": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 2779,
+            "lossMs": 196.108
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 3568,
+            "lossMs": 156.586
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 39.521,
+            "intervalMs": [
+              2.948,
+              90.943
+            ],
+            "wins": 27
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 2779,
+            "lossMs": 196.108
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 3568,
+            "lossMs": 156.586
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 39.521,
+            "intervalMs": [
+              2.948,
+              90.943
+            ],
+            "wins": 27
+          }
+        }
+      }
+    },
+    {
+      "prefix": 8,
+      "age": 0,
+      "all": {
+        "active": 11293,
+        "local": {
+          "people": 47,
+          "issued": 11293,
+          "covered": 9037,
+          "lossMs": 165.049
+        },
+        "rescued": 0,
+        "fallbackOnly": {
+          "reference": null,
+          "adjusted": null,
+          "contrast": null
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 9037,
+            "lossMs": 165.049
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 9037,
+            "lossMs": 165.049
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5675,
+        "local": {
+          "people": 47,
+          "issued": 5675,
+          "covered": 4472,
+          "lossMs": 197.541
+        },
+        "rescued": 0,
+        "fallbackOnly": {
+          "reference": null,
+          "adjusted": null,
+          "contrast": null
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 4472,
+            "lossMs": 197.541
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 4472,
+            "lossMs": 197.541
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5618,
+        "local": {
+          "people": 47,
+          "issued": 5618,
+          "covered": 4565,
+          "lossMs": 132.137
+        },
+        "rescued": 0,
+        "fallbackOnly": {
+          "reference": null,
+          "adjusted": null,
+          "contrast": null
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 4565,
+            "lossMs": 132.137
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 4565,
+            "lossMs": 132.137
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      }
+    },
+    {
+      "prefix": 8,
+      "age": 200,
+      "all": {
+        "active": 11286,
+        "local": {
+          "people": 47,
+          "issued": 11227,
+          "covered": 8989,
+          "lossMs": 165.362
+        },
+        "rescued": 59,
+        "fallbackOnly": {
+          "reference": {
+            "people": 2,
+            "issued": 59,
+            "covered": 59,
+            "lossMs": 135.561
+          },
+          "adjusted": {
+            "people": 2,
+            "issued": 59,
+            "covered": 41,
+            "lossMs": 119.945
+          },
+          "contrast": {
+            "people": 2,
+            "gainMs": 15.616,
+            "intervalMs": [
+              -1.837,
+              33.07
+            ],
+            "wins": 1
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 9048,
+            "lossMs": 165.374
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 9030,
+            "lossMs": 165.289
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0.086,
+            "intervalMs": [
+              -0.014,
+              0.27
+            ],
+            "wins": 1
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5673,
+        "local": {
+          "people": 47,
+          "issued": 5642,
+          "covered": 4440,
+          "lossMs": 198.068
+        },
+        "rescued": 31,
+        "fallbackOnly": {
+          "reference": {
+            "people": 1,
+            "issued": 31,
+            "covered": 31,
+            "lossMs": 178.994
+          },
+          "adjusted": {
+            "people": 1,
+            "issued": 31,
+            "covered": 31,
+            "lossMs": 145.924
+          },
+          "contrast": {
+            "people": 1,
+            "gainMs": 33.07,
+            "intervalMs": [
+              33.07,
+              33.07
+            ],
+            "wins": 1
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 4471,
+            "lossMs": 198.101
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 4471,
+            "lossMs": 197.922
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0.179,
+            "intervalMs": [
+              0,
+              0.536
+            ],
+            "wins": 1
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5613,
+        "local": {
+          "people": 47,
+          "issued": 5585,
+          "covered": 4549,
+          "lossMs": 132.357
+        },
+        "rescued": 28,
+        "fallbackOnly": {
+          "reference": {
+            "people": 1,
+            "issued": 28,
+            "covered": 28,
+            "lossMs": 92.129
+          },
+          "adjusted": {
+            "people": 1,
+            "issued": 28,
+            "covered": 10,
+            "lossMs": 93.966
+          },
+          "contrast": {
+            "people": 1,
+            "gainMs": -1.837,
+            "intervalMs": [
+              -1.837,
+              -1.837
+            ],
+            "wins": 0
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 4577,
+            "lossMs": 132.205
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 4559,
+            "lossMs": 132.214
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": -0.009,
+            "intervalMs": [
+              -0.028,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      }
+    },
+    {
+      "prefix": 8,
+      "age": 400,
+      "all": {
+        "active": 10763,
+        "local": {
+          "people": 47,
+          "issued": 9490,
+          "covered": 7652,
+          "lossMs": 168.246
+        },
+        "rescued": 1273,
+        "fallbackOnly": {
+          "reference": {
+            "people": 27,
+            "issued": 1273,
+            "covered": 1199,
+            "lossMs": 123.745
+          },
+          "adjusted": {
+            "people": 27,
+            "issued": 1273,
+            "covered": 1102,
+            "lossMs": 94.21
+          },
+          "contrast": {
+            "people": 27,
+            "gainMs": 29.536,
+            "intervalMs": [
+              17.993,
+              42.136
+            ],
+            "wins": 23
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 8851,
+            "lossMs": 169.856
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 8754,
+            "lossMs": 165.518
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 4.338,
+            "intervalMs": [
+              2.215,
+              6.892
+            ],
+            "wins": 23
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5545,
+        "local": {
+          "people": 47,
+          "issued": 5048,
+          "covered": 4000,
+          "lossMs": 192.472
+        },
+        "rescued": 497,
+        "fallbackOnly": {
+          "reference": {
+            "people": 12,
+            "issued": 497,
+            "covered": 479,
+            "lossMs": 204.865
+          },
+          "adjusted": {
+            "people": 12,
+            "issued": 497,
+            "covered": 429,
+            "lossMs": 141.197
+          },
+          "contrast": {
+            "people": 12,
+            "gainMs": 63.668,
+            "intervalMs": [
+              41.761,
+              85.626
+            ],
+            "wins": 12
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 4479,
+            "lossMs": 201.475
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 4429,
+            "lossMs": 195.492
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 5.983,
+            "intervalMs": [
+              2.375,
+              10.331
+            ],
+            "wins": 12
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5218,
+        "local": {
+          "people": 47,
+          "issued": 4442,
+          "covered": 3652,
+          "lossMs": 138.076
+        },
+        "rescued": 776,
+        "fallbackOnly": {
+          "reference": {
+            "people": 23,
+            "issued": 776,
+            "covered": 720,
+            "lossMs": 79.629
+          },
+          "adjusted": {
+            "people": 23,
+            "issued": 776,
+            "covered": 673,
+            "lossMs": 66.628
+          },
+          "contrast": {
+            "people": 23,
+            "gainMs": 13.001,
+            "intervalMs": [
+              5.622,
+              21.2
+            ],
+            "wins": 17
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 4372,
+            "lossMs": 135.606
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 4325,
+            "lossMs": 133.145
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 2.461,
+            "intervalMs": [
+              0.926,
+              4.203
+            ],
+            "wins": 17
+          }
+        }
+      }
+    },
+    {
+      "prefix": 8,
+      "age": 600,
+      "all": {
+        "active": 8887,
+        "local": {
+          "people": 47,
+          "issued": 5770,
+          "covered": 4636,
+          "lossMs": 185.46
+        },
+        "rescued": 3117,
+        "fallbackOnly": {
+          "reference": {
+            "people": 43,
+            "issued": 3117,
+            "covered": 2852,
+            "lossMs": 166.827
+          },
+          "adjusted": {
+            "people": 43,
+            "issued": 3117,
+            "covered": 2843,
+            "lossMs": 151.323
+          },
+          "contrast": {
+            "people": 43,
+            "gainMs": 15.505,
+            "intervalMs": [
+              2.456,
+              29.276
+            ],
+            "wins": 32
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 7488,
+            "lossMs": 184.337
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 7479,
+            "lossMs": 174.957
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 9.38,
+            "intervalMs": [
+              5.159,
+              13.727
+            ],
+            "wins": 32
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 4935,
+        "local": {
+          "people": 41,
+          "issued": 3111,
+          "covered": 2439,
+          "lossMs": 213.546
+        },
+        "rescued": 1824,
+        "fallbackOnly": {
+          "reference": {
+            "people": 36,
+            "issued": 1824,
+            "covered": 1740,
+            "lossMs": 187.836
+          },
+          "adjusted": {
+            "people": 36,
+            "issued": 1824,
+            "covered": 1686,
+            "lossMs": 165.147
+          },
+          "contrast": {
+            "people": 36,
+            "gainMs": 22.689,
+            "intervalMs": [
+              8.659,
+              35.645
+            ],
+            "wins": 29
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 4179,
+            "lossMs": 213.707
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 4125,
+            "lossMs": 200.46
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 13.247,
+            "intervalMs": [
+              6.993,
+              20.024
+            ],
+            "wins": 29
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 3952,
+        "local": {
+          "people": 42,
+          "issued": 2659,
+          "covered": 2197,
+          "lossMs": 148.326
+        },
+        "rescued": 1293,
+        "fallbackOnly": {
+          "reference": {
+            "people": 39,
+            "issued": 1293,
+            "covered": 1112,
+            "lossMs": 117.707
+          },
+          "adjusted": {
+            "people": 39,
+            "issued": 1293,
+            "covered": 1157,
+            "lossMs": 109.509
+          },
+          "contrast": {
+            "people": 39,
+            "gainMs": 8.197,
+            "intervalMs": [
+              -3.809,
+              22.128
+            ],
+            "wins": 22
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 3309,
+            "lossMs": 144.133
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 3354,
+            "lossMs": 140.136
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 3.997,
+            "intervalMs": [
+              0.453,
+              7.874
+            ],
+            "wins": 22
+          }
+        }
+      }
+    },
+    {
+      "prefix": 12,
+      "age": 0,
+      "all": {
+        "active": 11293,
+        "local": {
+          "people": 47,
+          "issued": 11293,
+          "covered": 9010,
+          "lossMs": 158.034
+        },
+        "rescued": 0,
+        "fallbackOnly": {
+          "reference": null,
+          "adjusted": null,
+          "contrast": null
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 9010,
+            "lossMs": 158.034
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 9010,
+            "lossMs": 158.034
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5675,
+        "local": {
+          "people": 47,
+          "issued": 5675,
+          "covered": 4468,
+          "lossMs": 189.11
+        },
+        "rescued": 0,
+        "fallbackOnly": {
+          "reference": null,
+          "adjusted": null,
+          "contrast": null
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 4468,
+            "lossMs": 189.11
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 4468,
+            "lossMs": 189.11
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5618,
+        "local": {
+          "people": 47,
+          "issued": 5618,
+          "covered": 4542,
+          "lossMs": 126.553
+        },
+        "rescued": 0,
+        "fallbackOnly": {
+          "reference": null,
+          "adjusted": null,
+          "contrast": null
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 4542,
+            "lossMs": 126.553
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 4542,
+            "lossMs": 126.553
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      }
+    },
+    {
+      "prefix": 12,
+      "age": 200,
+      "all": {
+        "active": 11286,
+        "local": {
+          "people": 47,
+          "issued": 11286,
+          "covered": 9006,
+          "lossMs": 158.035
+        },
+        "rescued": 0,
+        "fallbackOnly": {
+          "reference": null,
+          "adjusted": null,
+          "contrast": null
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 9006,
+            "lossMs": 158.035
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 9006,
+            "lossMs": 158.035
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5673,
+        "local": {
+          "people": 47,
+          "issued": 5673,
+          "covered": 4466,
+          "lossMs": 189.131
+        },
+        "rescued": 0,
+        "fallbackOnly": {
+          "reference": null,
+          "adjusted": null,
+          "contrast": null
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 4466,
+            "lossMs": 189.131
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 4466,
+            "lossMs": 189.131
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5613,
+        "local": {
+          "people": 47,
+          "issued": 5613,
+          "covered": 4540,
+          "lossMs": 126.51
+        },
+        "rescued": 0,
+        "fallbackOnly": {
+          "reference": null,
+          "adjusted": null,
+          "contrast": null
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 4540,
+            "lossMs": 126.51
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 4540,
+            "lossMs": 126.51
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      }
+    },
+    {
+      "prefix": 12,
+      "age": 400,
+      "all": {
+        "active": 10763,
+        "local": {
+          "people": 47,
+          "issued": 10671,
+          "covered": 8461,
+          "lossMs": 159.879
+        },
+        "rescued": 92,
+        "fallbackOnly": {
+          "reference": {
+            "people": 6,
+            "issued": 92,
+            "covered": 92,
+            "lossMs": 72.66
+          },
+          "adjusted": {
+            "people": 6,
+            "issued": 92,
+            "covered": 76,
+            "lossMs": 32.615
+          },
+          "contrast": {
+            "people": 6,
+            "gainMs": 40.045,
+            "intervalMs": [
+              25.03,
+              57.146
+            ],
+            "wins": 6
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 8553,
+            "lossMs": 159.339
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 8537,
+            "lossMs": 158.872
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0.468,
+            "intervalMs": [
+              0.083,
+              1.053
+            ],
+            "wins": 6
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5545,
+        "local": {
+          "people": 47,
+          "issued": 5528,
+          "covered": 4341,
+          "lossMs": 188.333
+        },
+        "rescued": 17,
+        "fallbackOnly": {
+          "reference": {
+            "people": 1,
+            "issued": 17,
+            "covered": 17,
+            "lossMs": 178.753
+          },
+          "adjusted": {
+            "people": 1,
+            "issued": 17,
+            "covered": 15,
+            "lossMs": 62.342
+          },
+          "contrast": {
+            "people": 1,
+            "gainMs": 116.411,
+            "intervalMs": [
+              116.411,
+              116.411
+            ],
+            "wins": 1
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 4358,
+            "lossMs": 188.325
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 4356,
+            "lossMs": 187.904
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0.421,
+            "intervalMs": [
+              0,
+              1.263
+            ],
+            "wins": 1
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5218,
+        "local": {
+          "people": 47,
+          "issued": 5143,
+          "covered": 4120,
+          "lossMs": 128.374
+        },
+        "rescued": 75,
+        "fallbackOnly": {
+          "reference": {
+            "people": 6,
+            "issued": 75,
+            "covered": 75,
+            "lossMs": 57.513
+          },
+          "adjusted": {
+            "people": 6,
+            "issued": 75,
+            "covered": 61,
+            "lossMs": 29.488
+          },
+          "contrast": {
+            "people": 6,
+            "gainMs": 28.025,
+            "intervalMs": [
+              16.376,
+              39.571
+            ],
+            "wins": 6
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 4195,
+            "lossMs": 127.79
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 4181,
+            "lossMs": 127.305
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0.485,
+            "intervalMs": [
+              0.125,
+              0.937
+            ],
+            "wins": 6
+          }
+        }
+      }
+    },
+    {
+      "prefix": 12,
+      "age": 600,
+      "all": {
+        "active": 8887,
+        "local": {
+          "people": 47,
+          "issued": 8167,
+          "covered": 6492,
+          "lossMs": 172.537
+        },
+        "rescued": 720,
+        "fallbackOnly": {
+          "reference": {
+            "people": 29,
+            "issued": 720,
+            "covered": 688,
+            "lossMs": 100.206
+          },
+          "adjusted": {
+            "people": 29,
+            "issued": 720,
+            "covered": 658,
+            "lossMs": 72.528
+          },
+          "contrast": {
+            "people": 29,
+            "gainMs": 27.678,
+            "intervalMs": [
+              17.093,
+              41.148
+            ],
+            "wins": 24
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 7180,
+            "lossMs": 168.178
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 7150,
+            "lossMs": 165.266
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 2.913,
+            "intervalMs": [
+              1.6,
+              4.52
+            ],
+            "wins": 24
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 4935,
+        "local": {
+          "people": 47,
+          "issued": 4718,
+          "covered": 3727,
+          "lossMs": 191.518
+        },
+        "rescued": 217,
+        "fallbackOnly": {
+          "reference": {
+            "people": 10,
+            "issued": 217,
+            "covered": 215,
+            "lossMs": 160.084
+          },
+          "adjusted": {
+            "people": 10,
+            "issued": 217,
+            "covered": 198,
+            "lossMs": 88.854
+          },
+          "contrast": {
+            "people": 10,
+            "gainMs": 71.23,
+            "intervalMs": [
+              48.278,
+              104.623
+            ],
+            "wins": 10
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 3942,
+            "lossMs": 191.672
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 3925,
+            "lossMs": 188.245
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 3.427,
+            "intervalMs": [
+              1.334,
+              6.257
+            ],
+            "wins": 10
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 3952,
+        "local": {
+          "people": 47,
+          "issued": 3449,
+          "covered": 2765,
+          "lossMs": 140.275
+        },
+        "rescued": 503,
+        "fallbackOnly": {
+          "reference": {
+            "people": 28,
+            "issued": 503,
+            "covered": 473,
+            "lossMs": 77.332
+          },
+          "adjusted": {
+            "people": 28,
+            "issued": 503,
+            "covered": 460,
+            "lossMs": 63.329
+          },
+          "contrast": {
+            "people": 28,
+            "gainMs": 14.003,
+            "intervalMs": [
+              7.985,
+              20.434
+            ],
+            "wins": 22
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 3238,
+            "lossMs": 136.93
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 3225,
+            "lossMs": 134.126
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 2.804,
+            "intervalMs": [
+              1.347,
+              4.414
+            ],
+            "wins": 22
+          }
+        }
+      }
+    },
+    {
+      "prefix": 24,
+      "age": 0,
+      "all": {
+        "active": 11293,
+        "local": {
+          "people": 47,
+          "issued": 11293,
+          "covered": 9321,
+          "lossMs": 152.178
+        },
+        "rescued": 0,
+        "fallbackOnly": {
+          "reference": null,
+          "adjusted": null,
+          "contrast": null
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 9321,
+            "lossMs": 152.178
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11293,
+            "covered": 9321,
+            "lossMs": 152.178
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5675,
+        "local": {
+          "people": 47,
+          "issued": 5675,
+          "covered": 4634,
+          "lossMs": 181.614
+        },
+        "rescued": 0,
+        "fallbackOnly": {
+          "reference": null,
+          "adjusted": null,
+          "contrast": null
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 4634,
+            "lossMs": 181.614
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5675,
+            "covered": 4634,
+            "lossMs": 181.614
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5618,
+        "local": {
+          "people": 47,
+          "issued": 5618,
+          "covered": 4687,
+          "lossMs": 122.349
+        },
+        "rescued": 0,
+        "fallbackOnly": {
+          "reference": null,
+          "adjusted": null,
+          "contrast": null
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 4687,
+            "lossMs": 122.349
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5618,
+            "covered": 4687,
+            "lossMs": 122.349
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      }
+    },
+    {
+      "prefix": 24,
+      "age": 200,
+      "all": {
+        "active": 11286,
+        "local": {
+          "people": 47,
+          "issued": 11286,
+          "covered": 9314,
+          "lossMs": 152.188
+        },
+        "rescued": 0,
+        "fallbackOnly": {
+          "reference": null,
+          "adjusted": null,
+          "contrast": null
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 9314,
+            "lossMs": 152.188
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 11286,
+            "covered": 9314,
+            "lossMs": 152.188
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5673,
+        "local": {
+          "people": 47,
+          "issued": 5673,
+          "covered": 4632,
+          "lossMs": 181.61
+        },
+        "rescued": 0,
+        "fallbackOnly": {
+          "reference": null,
+          "adjusted": null,
+          "contrast": null
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 4632,
+            "lossMs": 181.61
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5673,
+            "covered": 4632,
+            "lossMs": 181.61
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5613,
+        "local": {
+          "people": 47,
+          "issued": 5613,
+          "covered": 4682,
+          "lossMs": 122.356
+        },
+        "rescued": 0,
+        "fallbackOnly": {
+          "reference": null,
+          "adjusted": null,
+          "contrast": null
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 4682,
+            "lossMs": 122.356
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5613,
+            "covered": 4682,
+            "lossMs": 122.356
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      }
+    },
+    {
+      "prefix": 24,
+      "age": 400,
+      "all": {
+        "active": 10763,
+        "local": {
+          "people": 47,
+          "issued": 10740,
+          "covered": 8815,
+          "lossMs": 153.019
+        },
+        "rescued": 23,
+        "fallbackOnly": {
+          "reference": {
+            "people": 2,
+            "issued": 23,
+            "covered": 23,
+            "lossMs": 56.292
+          },
+          "adjusted": {
+            "people": 2,
+            "issued": 23,
+            "covered": 15,
+            "lossMs": 25.768
+          },
+          "contrast": {
+            "people": 2,
+            "gainMs": 30.524,
+            "intervalMs": [
+              17.989,
+              43.058
+            ],
+            "wins": 2
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 8838,
+            "lossMs": 152.801
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 10763,
+            "covered": 8830,
+            "lossMs": 152.718
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0.083,
+            "intervalMs": [
+              0,
+              0.229
+            ],
+            "wins": 2
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 5545,
+        "local": {
+          "people": 47,
+          "issued": 5545,
+          "covered": 4510,
+          "lossMs": 180.25
+        },
+        "rescued": 0,
+        "fallbackOnly": {
+          "reference": null,
+          "adjusted": null,
+          "contrast": null
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 4510,
+            "lossMs": 180.25
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5545,
+            "covered": 4510,
+            "lossMs": 180.25
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0,
+            "intervalMs": [
+              0,
+              0
+            ],
+            "wins": 0
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 5218,
+        "local": {
+          "people": 47,
+          "issued": 5195,
+          "covered": 4305,
+          "lossMs": 123.656
+        },
+        "rescued": 23,
+        "fallbackOnly": {
+          "reference": {
+            "people": 2,
+            "issued": 23,
+            "covered": 23,
+            "lossMs": 56.292
+          },
+          "adjusted": {
+            "people": 2,
+            "issued": 23,
+            "covered": 15,
+            "lossMs": 25.768
+          },
+          "contrast": {
+            "people": 2,
+            "gainMs": 30.524,
+            "intervalMs": [
+              17.989,
+              43.058
+            ],
+            "wins": 2
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 4328,
+            "lossMs": 123.334
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 5218,
+            "covered": 4320,
+            "lossMs": 123.136
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0.197,
+            "intervalMs": [
+              0,
+              0.538
+            ],
+            "wins": 2
+          }
+        }
+      }
+    },
+    {
+      "prefix": 24,
+      "age": 600,
+      "all": {
+        "active": 8887,
+        "local": {
+          "people": 47,
+          "issued": 8696,
+          "covered": 7083,
+          "lossMs": 160.482
+        },
+        "rescued": 191,
+        "fallbackOnly": {
+          "reference": {
+            "people": 22,
+            "issued": 191,
+            "covered": 188,
+            "lossMs": 63.068
+          },
+          "adjusted": {
+            "people": 22,
+            "issued": 191,
+            "covered": 181,
+            "lossMs": 42.941
+          },
+          "contrast": {
+            "people": 22,
+            "gainMs": 20.127,
+            "intervalMs": [
+              12.049,
+              30.016
+            ],
+            "wins": 22
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 7271,
+            "lossMs": 158.695
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 8887,
+            "covered": 7264,
+            "lossMs": 158.157
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0.537,
+            "intervalMs": [
+              0.218,
+              0.943
+            ],
+            "wins": 22
+          }
+        }
+      },
+      "DESKTOP": {
+        "active": 4935,
+        "local": {
+          "people": 47,
+          "issued": 4928,
+          "covered": 3960,
+          "lossMs": 180.526
+        },
+        "rescued": 7,
+        "fallbackOnly": {
+          "reference": {
+            "people": 1,
+            "issued": 7,
+            "covered": 7,
+            "lossMs": 173.657
+          },
+          "adjusted": {
+            "people": 1,
+            "issued": 7,
+            "covered": 7,
+            "lossMs": 78.835
+          },
+          "contrast": {
+            "people": 1,
+            "gainMs": 94.822,
+            "intervalMs": [
+              94.822,
+              94.822
+            ],
+            "wins": 1
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 3967,
+            "lossMs": 180.562
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 4935,
+            "covered": 3967,
+            "lossMs": 180.371
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 0.191,
+            "intervalMs": [
+              0,
+              0.573
+            ],
+            "wins": 1
+          }
+        }
+      },
+      "TOUCH": {
+        "active": 3952,
+        "local": {
+          "people": 47,
+          "issued": 3768,
+          "covered": 3123,
+          "lossMs": 131.873
+        },
+        "rescued": 184,
+        "fallbackOnly": {
+          "reference": {
+            "people": 22,
+            "issued": 184,
+            "covered": 181,
+            "lossMs": 59.116
+          },
+          "adjusted": {
+            "people": 22,
+            "issued": 184,
+            "covered": 174,
+            "lossMs": 41.287
+          },
+          "contrast": {
+            "people": 22,
+            "gainMs": 17.829,
+            "intervalMs": [
+              11.214,
+              26.13
+            ],
+            "wins": 22
+          }
+        },
+        "full": {
+          "reference": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 3304,
+            "lossMs": 129.347
+          },
+          "adjusted": {
+            "people": 47,
+            "issued": 3952,
+            "covered": 3297,
+            "lossMs": 128.148
+          },
+          "contrast": {
+            "people": 47,
+            "gainMs": 1.2,
+            "intervalMs": [
+              0.497,
+              2.145
+            ],
+            "wins": 22
+          }
+        }
+      }
+    }
+  ]
+}

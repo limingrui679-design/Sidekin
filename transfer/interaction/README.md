@@ -48,3 +48,35 @@ node transfer/interaction/replay.mjs --check
 The first command runs offline checks. The second retrieves the pinned 35.8 MB summary in memory, verifies SHA-256 before parsing and compares all aggregates with [results.json](results.json). Use `--write` to regenerate the report. The replay retains no input files. It uses the participant key only for in-memory joins, discards it before scoring and publishes no individual rows. It does not use survey answers, questionnaire files or detailed trajectories.
 
 **Attribution.** L. Findlater and L. Zhang (2020), *Input Accessibility: A Large Dataset and Summary Analysis of Age, Motor Ability and Input Performance*, ACM ASSETS. [Trial data and variable definitions](https://github.com/leahkf/mouseandtouchinput/tree/376fbd0640d99f1ae89d6384a42d51966e4a04f5) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Sidekin performed the pairing, timing forecasts and aggregation.
+
+## Short histories
+
+**What happens when the timer cannot issue a local forecast?** With seven previous movements, the eight-survivor rule abstained on every active trial. At 400 ms, scaling other people's durations to the user's pace reduced P80 loss by **45.068 ms** on average (95% participant interval 15.304–82.184). It helped 31 of 47 participants. Coverage rose from 77.9% to **90.4%**, above the 80% target. That makes the adjusted bound conservative on this cohort.
+
+[Explore by device, history and elapsed time](https://limingrui679-design.github.io/Sidekin/transfer.html#fallback) · [Aggregate results](fallback.json) · [Source code](fallback.mjs)
+
+| Prior trials per device and task | Elapsed | Local issued / active | Added forecasts | Reference loss | Pace-adjusted loss |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 400 ms | 0 / 10,763 | 10,763 | 231.047 | 231.047 |
+| 4 | 400 ms | 0 / 10,763 | 10,763 | 231.047 | 197.483 |
+| 7 | 400 ms | 0 / 10,763 | 10,763 | 231.047 | 185.979 |
+| 8 | 400 ms | 9,490 / 10,763 | 1,273 | 169.856 | 165.518 |
+| 12 | 400 ms | 10,671 / 10,763 | 92 | 159.339 | 158.872 |
+| 24 | 400 ms | 10,740 / 10,763 | 23 | 152.801 | 152.718 |
+| 24 | 600 ms | 8,696 / 8,887 | 191 | 158.695 | 158.157 |
+
+Both loss columns cover **all active trials** with local predictions retained whenever available. For example, after eight trials and 400 ms, only 1,273 additional forecasts depended on the fallback. On these cases alone, 27 people contributed and loss fell from 123.745 to 94.210 ms. The separate five-method analysis above requires common support across devices and has a different denominator.
+
+### Forecast protocol
+
+1. Freeze an independent reference library within this study. Reserve all 47 paired participants for evaluation, even when a task pair is invalid. From the other 688 participants, take only block zero for the matching device and task. Require unique trial indices and at least 24 records, then take the first 24 by index. Each cell uses 317–367 contributors. Device here means mouse or touchscreen.
+2. Keep the original 187 evaluation pairs. Reveal just the first 0, 4, 7, 8, 12 or 24 earlier local trials. This simulates shortened histories on a fixed test block. Selection of the evaluation sample uses block completeness, while the estimator sees only the matching reference data, the revealed prefix and elapsed time. Neither the user's other device nor block-one outcomes inform forecasts.
+3. Keep the desktop timer's local P80 whenever eight durations strictly exceed the current age. Otherwise use the reference durations for that device and task. In the second fallback, first multiply every reference duration by the ratio of the local median to the reference median. Use a ratio of one for empty histories. Select survivors **after** scaling, take the nearest-rank 80th percentile and subtract elapsed time. If scaling leaves fewer than eight survivors, use the unscaled reference. This research comparison leaves the desktop application unchanged.
+4. Count forecasts issued and bounds met separately. Calculate P80 loss in milliseconds per participant, then average across participants. The report separates local-only, fallback-only and full populations. No loss is assigned to abstention. Compare the two fallback policies on identical trials. Positive differences favor adjustment. For each comparison resample contributing people 5,000 times with replacement using seed 31337, preserving both devices and all tasks per person. These are pointwise percentile intervals conditional on the reference sample. The small fallback-only groups, including two people at 24 trials and 400 ms, support descriptive comparisons only.
+
+Run the checks below from the repository root. The second command fetches the pinned study file once, checks both the original report and the short-history replay, and verifies the published page data. To rebuild only the new aggregate copies, replace `--check` with `--write`.
+
+```sh
+node --test transfer/interaction/checks.mjs transfer/interaction/fallback.test.mjs
+node transfer/interaction/fallback.mjs --check
+```
