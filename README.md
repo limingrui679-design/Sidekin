@@ -24,6 +24,10 @@ After 15 seconds, separating test jobs by platform reduces the 80th-percentile l
 
 On independent Faster CPython traces, using the previous build on the same host beat pooling other hosts. Timing the new build locally reduced P80 loss further, from 25.85 to 15.58 ms at 400 ms. [Reproduce the hardware comparison](transfer/hardware/)
 
+**[Does timing transfer between mouse and touchscreen?](transfer/interaction/)** · 47 participants · 11,293 held-out movements
+
+On independent human input data, all 47 participants had lower average P80 loss at 400 ms with their own same-task, same-device history. Loss averaged 153.94 ms locally and 244.59 ms using the other device. A simple local countdown scored 153.99 ms. [Paired comparisons and uncertainty](transfer/interaction/#reading-the-comparison)
+
 ## How well do the time estimates transfer?
 
 With 220 earlier GitHub CLI workflow runs as history, the desktop estimator replayed **55 November runs** in timestamp order. At seven minutes it issued 35 forecasts, with 70.0 seconds mean absolute error against 66.5 for the historical-median baseline. At ten minutes only four attempts remained; errors were 94.5 and 112.5 seconds. The live view shows how many estimates could be issued at each age. [Replay the later workflow month](https://limingrui679-design.github.io/Sidekin/#follow-up) · [Timing protocol and source](docs/TASK_TIMING.md#november-follow-up)

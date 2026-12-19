@@ -1,0 +1,1416 @@
+{
+  "source": "https://raw.githubusercontent.com/leahkf/mouseandtouchinput/376fbd0640d99f1ae89d6384a42d51966e4a04f5/SummaryDataPerTrial%20N%3D735.csv",
+  "sha256": "ea337bcad696314ed87ed9c0ab69b60c385935beed1b4ba59b0d6bad7cf479bb",
+  "rows": 172933,
+  "participants": 735,
+  "bothDevices": 47,
+  "comparablePersonTasks": 187,
+  "trainingPerDeviceTask": 24,
+  "matchedTrainingGeometryPairs": 187,
+  "checkpoints": [
+    {
+      "ageMs": 0,
+      "overall": {
+        "eligible": 11293,
+        "common": 11293,
+        "people": 47,
+        "issued": {
+          "local": 11293,
+          "transferred": 11293,
+          "combined": 11293,
+          "staticLocal": 11293,
+          "mixedTasks": 11293
+        },
+        "scores": {
+          "local": {
+            "personMeanLossMs": 152.178,
+            "coveredTrials": 9321
+          },
+          "transferred": {
+            "personMeanLossMs": 242.144,
+            "coveredTrials": 8219
+          },
+          "combined": {
+            "personMeanLossMs": 174.487,
+            "coveredTrials": 9202
+          },
+          "staticLocal": {
+            "personMeanLossMs": 152.178,
+            "coveredTrials": 9321
+          },
+          "mixedTasks": {
+            "personMeanLossMs": 215.947,
+            "coveredTrials": 9274
+          }
+        },
+        "transferredMinusLocal": {
+          "meanMs": 89.966,
+          "bootstrap95Ms": [
+            71.894,
+            110.932
+          ],
+          "localWins": 47,
+          "ties": 0
+        }
+      },
+      "byTarget": {
+        "DESKTOP": {
+          "eligible": 5675,
+          "common": 5675,
+          "people": 47,
+          "issued": {
+            "local": 5675,
+            "transferred": 5675,
+            "combined": 5675,
+            "staticLocal": 5675,
+            "mixedTasks": 5675
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 181.614,
+              "coveredTrials": 4634
+            },
+            "transferred": {
+              "personMeanLossMs": 275.033,
+              "coveredTrials": 3187
+            },
+            "combined": {
+              "personMeanLossMs": 193.336,
+              "coveredTrials": 4113
+            },
+            "staticLocal": {
+              "personMeanLossMs": 181.614,
+              "coveredTrials": 4634
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 254.678,
+              "coveredTrials": 4627
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 93.419,
+            "bootstrap95Ms": [
+              71.304,
+              118.974
+            ],
+            "localWins": 47,
+            "ties": 0
+          }
+        },
+        "TOUCH": {
+          "eligible": 5618,
+          "common": 5618,
+          "people": 47,
+          "issued": {
+            "local": 5618,
+            "transferred": 5618,
+            "combined": 5618,
+            "staticLocal": 5618,
+            "mixedTasks": 5618
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 122.349,
+              "coveredTrials": 4687
+            },
+            "transferred": {
+              "personMeanLossMs": 208.723,
+              "coveredTrials": 5032
+            },
+            "combined": {
+              "personMeanLossMs": 155.481,
+              "coveredTrials": 5089
+            },
+            "staticLocal": {
+              "personMeanLossMs": 122.349,
+              "coveredTrials": 4687
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 176.741,
+              "coveredTrials": 4647
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 86.374,
+            "bootstrap95Ms": [
+              68.974,
+              108.513
+            ],
+            "localWins": 46,
+            "ties": 0
+          }
+        }
+      },
+      "byTask": {
+        "Crossing": {
+          "eligible": 2774,
+          "common": 2774,
+          "people": 46,
+          "issued": {
+            "local": 2774,
+            "transferred": 2774,
+            "combined": 2774,
+            "staticLocal": 2774,
+            "mixedTasks": 2774
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 93.252,
+              "coveredTrials": 2355
+            },
+            "transferred": {
+              "personMeanLossMs": 152.129,
+              "coveredTrials": 2050
+            },
+            "combined": {
+              "personMeanLossMs": 109.368,
+              "coveredTrials": 2277
+            },
+            "staticLocal": {
+              "personMeanLossMs": 93.252,
+              "coveredTrials": 2355
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 133.43,
+              "coveredTrials": 2633
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 58.878,
+            "bootstrap95Ms": [
+              42.339,
+              78.271
+            ],
+            "localWins": 45,
+            "ties": 0
+          }
+        },
+        "Dragging": {
+          "eligible": 2871,
+          "common": 2871,
+          "people": 47,
+          "issued": {
+            "local": 2871,
+            "transferred": 2871,
+            "combined": 2871,
+            "staticLocal": 2871,
+            "mixedTasks": 2871
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 115.171,
+              "coveredTrials": 2363
+            },
+            "transferred": {
+              "personMeanLossMs": 142.643,
+              "coveredTrials": 2234
+            },
+            "combined": {
+              "personMeanLossMs": 118.711,
+              "coveredTrials": 2374
+            },
+            "staticLocal": {
+              "personMeanLossMs": 115.171,
+              "coveredTrials": 2363
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 128.31,
+              "coveredTrials": 2214
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 27.473,
+            "bootstrap95Ms": [
+              13.685,
+              43.777
+            ],
+            "localWins": 35,
+            "ties": 0
+          }
+        },
+        "Pointing": {
+          "eligible": 2821,
+          "common": 2821,
+          "people": 47,
+          "issued": {
+            "local": 2821,
+            "transferred": 2821,
+            "combined": 2821,
+            "staticLocal": 2821,
+            "mixedTasks": 2821
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 65.168,
+              "coveredTrials": 2291
+            },
+            "transferred": {
+              "personMeanLossMs": 144.147,
+              "coveredTrials": 1847
+            },
+            "combined": {
+              "personMeanLossMs": 84.825,
+              "coveredTrials": 2252
+            },
+            "staticLocal": {
+              "personMeanLossMs": 65.168,
+              "coveredTrials": 2291
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 141.699,
+              "coveredTrials": 2746
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 78.979,
+            "bootstrap95Ms": [
+              52.263,
+              113.886
+            ],
+            "localWins": 44,
+            "ties": 0
+          }
+        },
+        "Steering": {
+          "eligible": 2827,
+          "common": 2827,
+          "people": 47,
+          "issued": {
+            "local": 2827,
+            "transferred": 2827,
+            "combined": 2827,
+            "staticLocal": 2827,
+            "mixedTasks": 2827
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 329.51,
+              "coveredTrials": 2312
+            },
+            "transferred": {
+              "personMeanLossMs": 519.061,
+              "coveredTrials": 2088
+            },
+            "combined": {
+              "personMeanLossMs": 378.134,
+              "coveredTrials": 2299
+            },
+            "staticLocal": {
+              "personMeanLossMs": 329.51,
+              "coveredTrials": 2312
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 453.529,
+              "coveredTrials": 1681
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 189.551,
+            "bootstrap95Ms": [
+              136.42,
+              252.768
+            ],
+            "localWins": 44,
+            "ties": 0
+          }
+        }
+      },
+      "matchedTrainingGeometry": {
+        "eligible": 11293,
+        "common": 11293,
+        "people": 47,
+        "issued": {
+          "local": 11293,
+          "transferred": 11293,
+          "combined": 11293,
+          "staticLocal": 11293,
+          "mixedTasks": 11293
+        },
+        "scores": {
+          "local": {
+            "personMeanLossMs": 152.078,
+            "coveredTrials": 9324
+          },
+          "transferred": {
+            "personMeanLossMs": 242.28,
+            "coveredTrials": 8216
+          },
+          "combined": {
+            "personMeanLossMs": 174.493,
+            "coveredTrials": 9201
+          },
+          "staticLocal": {
+            "personMeanLossMs": 152.078,
+            "coveredTrials": 9324
+          },
+          "mixedTasks": {
+            "personMeanLossMs": 215.908,
+            "coveredTrials": 9266
+          }
+        },
+        "transferredMinusLocal": {
+          "meanMs": 90.202,
+          "bootstrap95Ms": [
+            72.138,
+            110.913
+          ],
+          "localWins": 47,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "ageMs": 200,
+      "overall": {
+        "eligible": 11286,
+        "common": 11286,
+        "people": 47,
+        "issued": {
+          "local": 11286,
+          "transferred": 11286,
+          "combined": 11286,
+          "staticLocal": 11286,
+          "mixedTasks": 11286
+        },
+        "scores": {
+          "local": {
+            "personMeanLossMs": 152.188,
+            "coveredTrials": 9314
+          },
+          "transferred": {
+            "personMeanLossMs": 242.152,
+            "coveredTrials": 8212
+          },
+          "combined": {
+            "personMeanLossMs": 174.487,
+            "coveredTrials": 9196
+          },
+          "staticLocal": {
+            "personMeanLossMs": 152.188,
+            "coveredTrials": 9314
+          },
+          "mixedTasks": {
+            "personMeanLossMs": 215.957,
+            "coveredTrials": 9269
+          }
+        },
+        "transferredMinusLocal": {
+          "meanMs": 89.965,
+          "bootstrap95Ms": [
+            71.892,
+            110.96
+          ],
+          "localWins": 47,
+          "ties": 0
+        }
+      },
+      "byTarget": {
+        "DESKTOP": {
+          "eligible": 5673,
+          "common": 5673,
+          "people": 47,
+          "issued": {
+            "local": 5673,
+            "transferred": 5673,
+            "combined": 5673,
+            "staticLocal": 5673,
+            "mixedTasks": 5673
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 181.61,
+              "coveredTrials": 4632
+            },
+            "transferred": {
+              "personMeanLossMs": 275.064,
+              "coveredTrials": 3185
+            },
+            "combined": {
+              "personMeanLossMs": 193.318,
+              "coveredTrials": 4112
+            },
+            "staticLocal": {
+              "personMeanLossMs": 181.61,
+              "coveredTrials": 4632
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 254.697,
+              "coveredTrials": 4625
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 93.453,
+            "bootstrap95Ms": [
+              71.321,
+              118.988
+            ],
+            "localWins": 47,
+            "ties": 0
+          }
+        },
+        "TOUCH": {
+          "eligible": 5613,
+          "common": 5613,
+          "people": 47,
+          "issued": {
+            "local": 5613,
+            "transferred": 5613,
+            "combined": 5613,
+            "staticLocal": 5613,
+            "mixedTasks": 5613
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 122.356,
+              "coveredTrials": 4682
+            },
+            "transferred": {
+              "personMeanLossMs": 208.671,
+              "coveredTrials": 5027
+            },
+            "combined": {
+              "personMeanLossMs": 155.473,
+              "coveredTrials": 5084
+            },
+            "staticLocal": {
+              "personMeanLossMs": 122.356,
+              "coveredTrials": 4682
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 176.713,
+              "coveredTrials": 4644
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 86.316,
+            "bootstrap95Ms": [
+              68.843,
+              108.449
+            ],
+            "localWins": 46,
+            "ties": 0
+          }
+        }
+      },
+      "byTask": {
+        "Crossing": {
+          "eligible": 2770,
+          "common": 2770,
+          "people": 46,
+          "issued": {
+            "local": 2770,
+            "transferred": 2770,
+            "combined": 2770,
+            "staticLocal": 2770,
+            "mixedTasks": 2770
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 93.271,
+              "coveredTrials": 2351
+            },
+            "transferred": {
+              "personMeanLossMs": 152.152,
+              "coveredTrials": 2046
+            },
+            "combined": {
+              "personMeanLossMs": 109.335,
+              "coveredTrials": 2274
+            },
+            "staticLocal": {
+              "personMeanLossMs": 93.271,
+              "coveredTrials": 2351
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 133.405,
+              "coveredTrials": 2629
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 58.881,
+            "bootstrap95Ms": [
+              42.341,
+              78.274
+            ],
+            "localWins": 45,
+            "ties": 0
+          }
+        },
+        "Dragging": {
+          "eligible": 2869,
+          "common": 2869,
+          "people": 47,
+          "issued": {
+            "local": 2869,
+            "transferred": 2869,
+            "combined": 2869,
+            "staticLocal": 2869,
+            "mixedTasks": 2869
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 115.108,
+              "coveredTrials": 2361
+            },
+            "transferred": {
+              "personMeanLossMs": 142.56,
+              "coveredTrials": 2232
+            },
+            "combined": {
+              "personMeanLossMs": 118.631,
+              "coveredTrials": 2372
+            },
+            "staticLocal": {
+              "personMeanLossMs": 115.108,
+              "coveredTrials": 2361
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 128.166,
+              "coveredTrials": 2213
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 27.451,
+            "bootstrap95Ms": [
+              13.652,
+              43.751
+            ],
+            "localWins": 35,
+            "ties": 0
+          }
+        },
+        "Pointing": {
+          "eligible": 2821,
+          "common": 2821,
+          "people": 47,
+          "issued": {
+            "local": 2821,
+            "transferred": 2821,
+            "combined": 2821,
+            "staticLocal": 2821,
+            "mixedTasks": 2821
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 65.168,
+              "coveredTrials": 2291
+            },
+            "transferred": {
+              "personMeanLossMs": 144.147,
+              "coveredTrials": 1847
+            },
+            "combined": {
+              "personMeanLossMs": 84.825,
+              "coveredTrials": 2252
+            },
+            "staticLocal": {
+              "personMeanLossMs": 65.168,
+              "coveredTrials": 2291
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 141.746,
+              "coveredTrials": 2746
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 78.979,
+            "bootstrap95Ms": [
+              52.263,
+              113.886
+            ],
+            "localWins": 44,
+            "ties": 0
+          }
+        },
+        "Steering": {
+          "eligible": 2826,
+          "common": 2826,
+          "people": 47,
+          "issued": {
+            "local": 2826,
+            "transferred": 2826,
+            "combined": 2826,
+            "staticLocal": 2826,
+            "mixedTasks": 2826
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 329.526,
+              "coveredTrials": 2311
+            },
+            "transferred": {
+              "personMeanLossMs": 519.044,
+              "coveredTrials": 2087
+            },
+            "combined": {
+              "personMeanLossMs": 378.147,
+              "coveredTrials": 2298
+            },
+            "staticLocal": {
+              "personMeanLossMs": 329.526,
+              "coveredTrials": 2311
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 453.6,
+              "coveredTrials": 1681
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 189.518,
+            "bootstrap95Ms": [
+              136.37,
+              252.735
+            ],
+            "localWins": 44,
+            "ties": 0
+          }
+        }
+      },
+      "matchedTrainingGeometry": {
+        "eligible": 11286,
+        "common": 11286,
+        "people": 47,
+        "issued": {
+          "local": 11286,
+          "transferred": 11286,
+          "combined": 11286,
+          "staticLocal": 11286,
+          "mixedTasks": 11286
+        },
+        "scores": {
+          "local": {
+            "personMeanLossMs": 152.088,
+            "coveredTrials": 9317
+          },
+          "transferred": {
+            "personMeanLossMs": 242.29,
+            "coveredTrials": 8209
+          },
+          "combined": {
+            "personMeanLossMs": 174.492,
+            "coveredTrials": 9195
+          },
+          "staticLocal": {
+            "personMeanLossMs": 152.088,
+            "coveredTrials": 9317
+          },
+          "mixedTasks": {
+            "personMeanLossMs": 215.923,
+            "coveredTrials": 9262
+          }
+        },
+        "transferredMinusLocal": {
+          "meanMs": 90.202,
+          "bootstrap95Ms": [
+            72.101,
+            110.931
+          ],
+          "localWins": 47,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "ageMs": 400,
+      "overall": {
+        "eligible": 10763,
+        "common": 10667,
+        "people": 47,
+        "issued": {
+          "local": 10740,
+          "transferred": 10690,
+          "combined": 10763,
+          "staticLocal": 10763,
+          "mixedTasks": 10763
+        },
+        "scores": {
+          "local": {
+            "personMeanLossMs": 153.941,
+            "coveredTrials": 8756
+          },
+          "transferred": {
+            "personMeanLossMs": 244.587,
+            "coveredTrials": 7680
+          },
+          "combined": {
+            "personMeanLossMs": 176.004,
+            "coveredTrials": 8678
+          },
+          "staticLocal": {
+            "personMeanLossMs": 153.992,
+            "coveredTrials": 8737
+          },
+          "mixedTasks": {
+            "personMeanLossMs": 218.786,
+            "coveredTrials": 8732
+          }
+        },
+        "transferredMinusLocal": {
+          "meanMs": 90.645,
+          "bootstrap95Ms": [
+            72.211,
+            111.917
+          ],
+          "localWins": 47,
+          "ties": 0
+        }
+      },
+      "byTarget": {
+        "DESKTOP": {
+          "eligible": 5545,
+          "common": 5472,
+          "people": 47,
+          "issued": {
+            "local": 5545,
+            "transferred": 5472,
+            "combined": 5545,
+            "staticLocal": 5545,
+            "mixedTasks": 5545
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 182.489,
+              "coveredTrials": 4451
+            },
+            "transferred": {
+              "personMeanLossMs": 278.661,
+              "coveredTrials": 3069
+            },
+            "combined": {
+              "personMeanLossMs": 195.32,
+              "coveredTrials": 3994
+            },
+            "staticLocal": {
+              "personMeanLossMs": 182.509,
+              "coveredTrials": 4451
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 259.127,
+              "coveredTrials": 4454
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 96.172,
+            "bootstrap95Ms": [
+              73.598,
+              121.955
+            ],
+            "localWins": 47,
+            "ties": 0
+          }
+        },
+        "TOUCH": {
+          "eligible": 5218,
+          "common": 5195,
+          "people": 47,
+          "issued": {
+            "local": 5195,
+            "transferred": 5218,
+            "combined": 5218,
+            "staticLocal": 5218,
+            "mixedTasks": 5218
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 123.656,
+              "coveredTrials": 4305
+            },
+            "transferred": {
+              "personMeanLossMs": 208.019,
+              "coveredTrials": 4611
+            },
+            "combined": {
+              "personMeanLossMs": 155.613,
+              "coveredTrials": 4684
+            },
+            "staticLocal": {
+              "personMeanLossMs": 123.748,
+              "coveredTrials": 4286
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 176.055,
+              "coveredTrials": 4278
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 84.364,
+            "bootstrap95Ms": [
+              66.399,
+              106.842
+            ],
+            "localWins": 46,
+            "ties": 0
+          }
+        }
+      },
+      "byTask": {
+        "Crossing": {
+          "eligible": 2534,
+          "common": 2474,
+          "people": 44,
+          "issued": {
+            "local": 2519,
+            "transferred": 2489,
+            "combined": 2534,
+            "staticLocal": 2534,
+            "mixedTasks": 2534
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 93.398,
+              "coveredTrials": 2082
+            },
+            "transferred": {
+              "personMeanLossMs": 151.787,
+              "coveredTrials": 1800
+            },
+            "combined": {
+              "personMeanLossMs": 109.389,
+              "coveredTrials": 2025
+            },
+            "staticLocal": {
+              "personMeanLossMs": 93.384,
+              "coveredTrials": 2080
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 133.112,
+              "coveredTrials": 2342
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 58.388,
+            "bootstrap95Ms": [
+              41.512,
+              76.922
+            ],
+            "localWins": 43,
+            "ties": 0
+          }
+        },
+        "Dragging": {
+          "eligible": 2851,
+          "common": 2851,
+          "people": 47,
+          "issued": {
+            "local": 2851,
+            "transferred": 2851,
+            "combined": 2851,
+            "staticLocal": 2851,
+            "mixedTasks": 2851
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 114.561,
+              "coveredTrials": 2343
+            },
+            "transferred": {
+              "personMeanLossMs": 141.816,
+              "coveredTrials": 2214
+            },
+            "combined": {
+              "personMeanLossMs": 118.255,
+              "coveredTrials": 2357
+            },
+            "staticLocal": {
+              "personMeanLossMs": 114.561,
+              "coveredTrials": 2343
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 125.853,
+              "coveredTrials": 2241
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 27.254,
+            "bootstrap95Ms": [
+              13.386,
+              43.532
+            ],
+            "localWins": 34,
+            "ties": 0
+          }
+        },
+        "Pointing": {
+          "eligible": 2655,
+          "common": 2619,
+          "people": 46,
+          "issued": {
+            "local": 2647,
+            "transferred": 2627,
+            "combined": 2655,
+            "staticLocal": 2655,
+            "mixedTasks": 2655
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 65.727,
+              "coveredTrials": 2118
+            },
+            "transferred": {
+              "personMeanLossMs": 143.295,
+              "coveredTrials": 1680
+            },
+            "combined": {
+              "personMeanLossMs": 84.035,
+              "coveredTrials": 2080
+            },
+            "staticLocal": {
+              "personMeanLossMs": 65.882,
+              "coveredTrials": 2106
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 144.111,
+              "coveredTrials": 2549
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 77.568,
+            "bootstrap95Ms": [
+              49.731,
+              113.826
+            ],
+            "localWins": 43,
+            "ties": 0
+          }
+        },
+        "Steering": {
+          "eligible": 2723,
+          "common": 2723,
+          "people": 47,
+          "issued": {
+            "local": 2723,
+            "transferred": 2723,
+            "combined": 2723,
+            "staticLocal": 2723,
+            "mixedTasks": 2723
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 330.479,
+              "coveredTrials": 2213
+            },
+            "transferred": {
+              "personMeanLossMs": 522.823,
+              "coveredTrials": 1986
+            },
+            "combined": {
+              "personMeanLossMs": 378.036,
+              "coveredTrials": 2216
+            },
+            "staticLocal": {
+              "personMeanLossMs": 330.558,
+              "coveredTrials": 2208
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 458.606,
+              "coveredTrials": 1600
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 192.344,
+            "bootstrap95Ms": [
+              138.31,
+              255.398
+            ],
+            "localWins": 44,
+            "ties": 0
+          }
+        }
+      },
+      "matchedTrainingGeometry": {
+        "eligible": 10763,
+        "common": 10667,
+        "people": 47,
+        "issued": {
+          "local": 10740,
+          "transferred": 10690,
+          "combined": 10763,
+          "staticLocal": 10763,
+          "mixedTasks": 10763
+        },
+        "scores": {
+          "local": {
+            "personMeanLossMs": 153.837,
+            "coveredTrials": 8759
+          },
+          "transferred": {
+            "personMeanLossMs": 244.923,
+            "coveredTrials": 7676
+          },
+          "combined": {
+            "personMeanLossMs": 175.993,
+            "coveredTrials": 8685
+          },
+          "staticLocal": {
+            "personMeanLossMs": 153.908,
+            "coveredTrials": 8740
+          },
+          "mixedTasks": {
+            "personMeanLossMs": 218.794,
+            "coveredTrials": 8722
+          }
+        },
+        "transferredMinusLocal": {
+          "meanMs": 91.085,
+          "bootstrap95Ms": [
+            72.726,
+            112.356
+          ],
+          "localWins": 47,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "ageMs": 600,
+      "overall": {
+        "eligible": 8887,
+        "common": 7967,
+        "people": 47,
+        "issued": {
+          "local": 8696,
+          "transferred": 8151,
+          "combined": 8880,
+          "staticLocal": 8887,
+          "mixedTasks": 8887
+        },
+        "scores": {
+          "local": {
+            "personMeanLossMs": 166.813,
+            "coveredTrials": 6529
+          },
+          "transferred": {
+            "personMeanLossMs": 252.47,
+            "coveredTrials": 5790
+          },
+          "combined": {
+            "personMeanLossMs": 185.318,
+            "coveredTrials": 6491
+          },
+          "staticLocal": {
+            "personMeanLossMs": 167.871,
+            "coveredTrials": 6403
+          },
+          "mixedTasks": {
+            "personMeanLossMs": 235.755,
+            "coveredTrials": 6364
+          }
+        },
+        "transferredMinusLocal": {
+          "meanMs": 85.658,
+          "bootstrap95Ms": [
+            65.259,
+            108.731
+          ],
+          "localWins": 46,
+          "ties": 0
+        }
+      },
+      "byTarget": {
+        "DESKTOP": {
+          "eligible": 4935,
+          "common": 4199,
+          "people": 47,
+          "issued": {
+            "local": 4928,
+            "transferred": 4199,
+            "combined": 4928,
+            "staticLocal": 4935,
+            "mixedTasks": 4935
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 195.872,
+              "coveredTrials": 3406
+            },
+            "transferred": {
+              "personMeanLossMs": 288.234,
+              "coveredTrials": 2555
+            },
+            "combined": {
+              "personMeanLossMs": 205.318,
+              "coveredTrials": 3172
+            },
+            "staticLocal": {
+              "personMeanLossMs": 196.159,
+              "coveredTrials": 3362
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 283.7,
+              "coveredTrials": 3326
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 92.362,
+            "bootstrap95Ms": [
+              67.208,
+              120.979
+            ],
+            "localWins": 45,
+            "ties": 0
+          }
+        },
+        "TOUCH": {
+          "eligible": 3952,
+          "common": 3768,
+          "people": 47,
+          "issued": {
+            "local": 3768,
+            "transferred": 3952,
+            "combined": 3952,
+            "staticLocal": 3952,
+            "mixedTasks": 3952
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 131.873,
+              "coveredTrials": 3123
+            },
+            "transferred": {
+              "personMeanLossMs": 208.637,
+              "coveredTrials": 3235
+            },
+            "combined": {
+              "personMeanLossMs": 162.215,
+              "coveredTrials": 3319
+            },
+            "staticLocal": {
+              "personMeanLossMs": 133.907,
+              "coveredTrials": 3041
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 177.044,
+              "coveredTrials": 3038
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 76.764,
+            "bootstrap95Ms": [
+              56.955,
+              100.326
+            ],
+            "localWins": 43,
+            "ties": 0
+          }
+        }
+      },
+      "byTask": {
+        "Crossing": {
+          "eligible": 1890,
+          "common": 1568,
+          "people": 33,
+          "issued": {
+            "local": 1810,
+            "transferred": 1641,
+            "combined": 1883,
+            "staticLocal": 1890,
+            "mixedTasks": 1890
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 99.126,
+              "coveredTrials": 1316
+            },
+            "transferred": {
+              "personMeanLossMs": 152.062,
+              "coveredTrials": 1143
+            },
+            "combined": {
+              "personMeanLossMs": 113.534,
+              "coveredTrials": 1284
+            },
+            "staticLocal": {
+              "personMeanLossMs": 99.669,
+              "coveredTrials": 1279
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 143.703,
+              "coveredTrials": 1487
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 52.936,
+            "bootstrap95Ms": [
+              34.567,
+              75.519
+            ],
+            "localWins": 28,
+            "ties": 0
+          }
+        },
+        "Dragging": {
+          "eligible": 2665,
+          "common": 2665,
+          "people": 47,
+          "issued": {
+            "local": 2665,
+            "transferred": 2665,
+            "combined": 2665,
+            "staticLocal": 2665,
+            "mixedTasks": 2665
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 112.439,
+              "coveredTrials": 2168
+            },
+            "transferred": {
+              "personMeanLossMs": 139.674,
+              "coveredTrials": 2044
+            },
+            "combined": {
+              "personMeanLossMs": 115.079,
+              "coveredTrials": 2187
+            },
+            "staticLocal": {
+              "personMeanLossMs": 112.304,
+              "coveredTrials": 2157
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 125.361,
+              "coveredTrials": 2210
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 27.235,
+            "bootstrap95Ms": [
+              12.746,
+              44.341
+            ],
+            "localWins": 32,
+            "ties": 1
+          }
+        },
+        "Pointing": {
+          "eligible": 1987,
+          "common": 1453,
+          "people": 29,
+          "issued": {
+            "local": 1893,
+            "transferred": 1547,
+            "combined": 1987,
+            "staticLocal": 1987,
+            "mixedTasks": 1987
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 74.147,
+              "coveredTrials": 1200
+            },
+            "transferred": {
+              "personMeanLossMs": 148.827,
+              "coveredTrials": 976
+            },
+            "combined": {
+              "personMeanLossMs": 92.068,
+              "coveredTrials": 1170
+            },
+            "staticLocal": {
+              "personMeanLossMs": 74.961,
+              "coveredTrials": 1170
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 170.212,
+              "coveredTrials": 1395
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 74.68,
+            "bootstrap95Ms": [
+              32.839,
+              128.092
+            ],
+            "localWins": 27,
+            "ties": 0
+          }
+        },
+        "Steering": {
+          "eligible": 2345,
+          "common": 2281,
+          "people": 45,
+          "issued": {
+            "local": 2328,
+            "transferred": 2298,
+            "combined": 2345,
+            "staticLocal": 2345,
+            "mixedTasks": 2345
+          },
+          "scores": {
+            "local": {
+              "personMeanLossMs": 340.891,
+              "coveredTrials": 1845
+            },
+            "transferred": {
+              "personMeanLossMs": 526.777,
+              "coveredTrials": 1627
+            },
+            "combined": {
+              "personMeanLossMs": 383.229,
+              "coveredTrials": 1850
+            },
+            "staticLocal": {
+              "personMeanLossMs": 343.465,
+              "coveredTrials": 1797
+            },
+            "mixedTasks": {
+              "personMeanLossMs": 485.01,
+              "coveredTrials": 1272
+            }
+          },
+          "transferredMinusLocal": {
+            "meanMs": 185.885,
+            "bootstrap95Ms": [
+              131.499,
+              250.566
+            ],
+            "localWins": 42,
+            "ties": 0
+          }
+        }
+      },
+      "matchedTrainingGeometry": {
+        "eligible": 8887,
+        "common": 7976,
+        "people": 47,
+        "issued": {
+          "local": 8703,
+          "transferred": 8153,
+          "combined": 8880,
+          "staticLocal": 8887,
+          "mixedTasks": 8887
+        },
+        "scores": {
+          "local": {
+            "personMeanLossMs": 167.624,
+            "coveredTrials": 6532
+          },
+          "transferred": {
+            "personMeanLossMs": 253.702,
+            "coveredTrials": 5787
+          },
+          "combined": {
+            "personMeanLossMs": 186.975,
+            "coveredTrials": 6507
+          },
+          "staticLocal": {
+            "personMeanLossMs": 169.099,
+            "coveredTrials": 6407
+          },
+          "mixedTasks": {
+            "personMeanLossMs": 237.43,
+            "coveredTrials": 6369
+          }
+        },
+        "transferredMinusLocal": {
+          "meanMs": 86.079,
+          "bootstrap95Ms": [
+            66.44,
+            108.16
+          ],
+          "localWins": 47,
+          "ties": 0
+        }
+      }
+    }
+  ]
+}
