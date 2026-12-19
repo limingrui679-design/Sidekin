@@ -34,7 +34,7 @@ jobs:
       - run: node transfer/replay.mjs --check
       - run: node transfer/runners/score.mjs --check
       - run: node transfer/hardware/replay.mjs --check
-      - run: node --test transfer/interaction/checks.mjs transfer/interaction/fallback.test.mjs
+      - run: node --test transfer/interaction/checks.mjs transfer/interaction/fallback-checks.mjs
       - name: Reproduce both interaction studies with one verified download
         if: runner.os == 'macOS'
         run: node transfer/interaction/fallback.mjs --check

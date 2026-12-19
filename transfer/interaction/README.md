@@ -77,6 +77,6 @@ Both loss columns cover **all active trials** with local predictions retained wh
 Run the checks below from the repository root. The second command fetches the pinned study file once, checks both the original report and the short-history replay, and verifies the published page data. To rebuild only the new aggregate copies, replace `--check` with `--write`.
 
 ```sh
-node --test transfer/interaction/checks.mjs transfer/interaction/fallback.test.mjs
+node --test transfer/interaction/checks.mjs transfer/interaction/fallback-checks.mjs
 node transfer/interaction/fallback.mjs --check
 ```
