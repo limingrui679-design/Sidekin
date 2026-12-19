@@ -1,0 +1,39 @@
+name: Matched Sidekin command timings
+on:
+  workflow_dispatch:
+  push:
+    branches: [evidence/sidekin-machine-transfer]
+permissions:
+  contents: read
+jobs:
+  capture:
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest, ubuntu-latest]
+        replica: [a, b]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: '22.20.0'
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - shell: bash
+        run: |
+          mkdir -p artifacts/clock
+          cd artifacts/clock
+          if [[ "$RUNNER_OS" == Windows ]]; then
+            python ../../transfer/measure.py --blocks 30
+          else
+            python3 ../../transfer/measure.py --blocks 30
+          fi
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        with:
+          name: clock-${{ matrix.os }}-${{ matrix.replica }}
+          path: artifacts/clock/
+          if-no-files-found: error

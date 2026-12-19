@@ -1,5 +1,6 @@
 """Capture elapsed time only. Run in a checkout with the locked dependencies installed."""
 
+import argparse
 import csv
 import json
 import platform
@@ -22,6 +23,9 @@ TASKS = {
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--blocks", type=int, choices=(30, 60), default=60)
+    args = parser.parse_args()
     names = list(TASKS)
 
     def out(*args):
@@ -37,7 +41,7 @@ def main():
     with Path("desktop.csv").open("x") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["block", "task", "ms"])
-        for block in range(60):
+        for block in range(args.blocks):
             order = names[block % 3 :] + names[: block % 3]
             for task in order[::-1] if block % 2 else order:
                 start = time.perf_counter_ns()
